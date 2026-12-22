@@ -10,8 +10,49 @@
 /what-happens-after-you-pass-a-prop-firm-challenge  /what-happens-after-you-pass-prop-firm-challenge  301
 /blog/what-happens-after-you-pass-a-prop-firm-challenge  /what-happens-after-you-pass-prop-firm-challenge  301
 
+# Tab addresses: serve the app, keep the address in the browser
+/quiz  /  200
+/firms  /  200
+/challenges  /  200
+/compare  /  200
+/trust  /  200
+/payouts  /  200
+/news  /  200
+/journal  /  200
+/tracker  /  200
+/leaderboard  /  200
+/competition  /  200
+/rewards  /  200
+/education  /  200
+/logbook  /  200
+/blog  /  200
+/legal  /  200
+/contact  /  200
+/hotdeals  /  200
+/pricefinder  /  200
+
+# Trailing slash -> clean tab address
+/quiz/  /quiz  301
+/firms/  /firms  301
+/challenges/  /challenges  301
+/compare/  /compare  301
+/trust/  /trust  301
+/payouts/  /payouts  301
+/news/  /news  301
+/journal/  /journal  301
+/tracker/  /tracker  301
+/leaderboard/  /leaderboard  301
+/competition/  /competition  301
+/rewards/  /rewards  301
+/education/  /education  301
+/logbook/  /logbook  301
+/blog/  /blog  301
+/legal/  /legal  301
+/contact/  /contact  301
+/hotdeals/  /hotdeals  301
+/pricefinder/  /pricefinder  301
+
 # Old /blog/<slug> URLs -> /<slug>
 /blog/*  /:splat  301
-/blog  /  301
 
 # NOTE: do NOT add a catch-all "/*  /index.html  200" rule. It makes every wrong URL return 200 with the homepage (soft 404s).
