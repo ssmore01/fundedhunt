@@ -3276,6 +3276,18 @@ setTimeout(pfRender, 500);
 </div>
 
 <script>
+/* Show the tab named in the address right away (no Dashboard flash on refresh) */
+(function(){
+  var m = window.location.pathname.match(/^\/([a-z]+)\/?$/);
+  var panel = m && document.getElementById('panel-' + m[1]);
+  if (!panel) return;
+  document.querySelectorAll('.panel').forEach(function(p){ p.classList.remove('active'); });
+  panel.classList.add('active');
+  document.querySelectorAll('.sb-item').forEach(function(i){ i.classList.toggle('active', i.getAttribute('data-panel') === m[1]); });
+  var t = document.getElementById('ticker'); if (t) t.style.display = 'none';
+})();
+</script>
+<script>
 
 const FIRMS=[
   {id:'funding-pips',
@@ -7225,7 +7237,25 @@ const PANEL_TITLES = {
   contact:['Contact Us','Get in touch with us'],
   hotdeals:['Hot Deals','Limited time offers'],
   pricefinder:['Price Finder','Cheapest to most expensive'],
+  competition:['Competition','Trading competitions'],
 };
+
+// ── Tab addresses: every tab has its own URL, so refresh and Back keep you there ──
+const HOME_TITLE = document.title;
+function tabFromURL(){
+  const path = window.location.pathname;
+  if (path === '/' || path === '/index.html') return 'home';
+  const m = path.match(/^\/([a-z]+)\/?$/);
+  return (m && PANEL_TITLES.hasOwnProperty(m[1])) ? m[1] : null;
+}
+function syncTabURL(panelId, fromURL){
+  if (!PANEL_TITLES.hasOwnProperty(panelId)) return;
+  document.title = panelId === 'home' ? HOME_TITLE : PANEL_TITLES[panelId][0] + ' | FundedHunt';
+  if (fromURL) return;   // address is already correct (page load, Back, Forward)
+  const newPath = panelId === 'home' ? '/' : '/' + panelId;
+  if (window.location.pathname === newPath) return;
+  try { history.pushState({ tab: panelId }, '', newPath); } catch(e) {}
+}
 
 function toggleSidebar(){
   const sb = document.getElementById('sidebar');
@@ -7250,7 +7280,8 @@ function closeSidebar(){
   document.body.style.overflow='';
 }
 
-function nav(panelId) {
+function nav(panelId, opts) {
+  syncTabURL(panelId, opts && opts.fromURL);
   if(panelId==='blog') {
     // Always reset blog to list view before showing panel
     const lv = document.getElementById('blogListView');
@@ -12223,7 +12254,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   setMarket('CFD');
   renderChallenges();
   renderBlog();
-  nav('home');
+  try { nav(tabFromURL() || 'home', { fromURL: true }); }
+  catch(e) { console.error('Could not restore tab', e); }
   initCookieBanner();
   injectFooter();
 });
@@ -12514,6 +12546,9 @@ async function onUserLoggedIn(user) {
   // loadLogbookFromSupabase already calls renderLogbook + updateLogbookBadge
   // Also refresh tracker if that panel is currently open
   if(state.currentPanel === 'tracker') renderTracker();
+  if(state.currentPanel === 'journal') renderTJPanel();
+  if(state.currentPanel === 'rewards') renderRewards();
+  if(state.currentPanel === 'leaderboard') renderLeaderboard();
 }
 
 // ── When user logs out ─────────────────────────────────────────
@@ -15563,9 +15598,9 @@ function closeBlogArticle(){
   document.getElementById('blogArticleView').style.display='none';
   const isPostURL = BLOG_POSTS.some(p => window.location.pathname === '/' + p.id);
   if (isPostURL) {
-    history.pushState({}, '', '/');
+    history.pushState({ tab: 'blog' }, '', '/blog');
   }
-  document.title = 'FundedHunt — The Prop Firm Discovery Platform';
+  document.title = 'Blog | FundedHunt';
 }
 
 // ── Deep-link routing: open the right blog post directly from the URL ──
@@ -15576,7 +15611,7 @@ function routeFromURL(){
     const slug = match[1];
     const post = BLOG_POSTS.find(p => p.id === slug);
     if (post) {
-      nav('blog');
+      nav('blog', { fromURL: true });
       setTimeout(() => openBlogPost(slug), 60);
       return true;
     }
@@ -15584,9 +15619,16 @@ function routeFromURL(){
   return false;
 }
 window.addEventListener('popstate', () => {
-  if (!routeFromURL()) {
-    closeBlogArticle();
+  // Close any open popup (firm details, journal entry) so it does not sit over another tab
+  document.querySelectorAll('.overlay.open').forEach(o => {
+    if (!['overlay-auth','overlay-verify','overlay-resetpwd'].includes(o.id)) o.classList.remove('open');
+  });
+  const tab = tabFromURL();
+  if (tab) {
+    if (tab !== state.currentPanel || tab === 'blog') nav(tab, { fromURL: true });
+    return;
   }
+  if (!routeFromURL()) closeBlogArticle();
 });
 document.addEventListener('DOMContentLoaded', () => {
   setTimeout(routeFromURL, 200);
