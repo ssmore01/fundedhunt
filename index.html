@@ -1423,7 +1423,7 @@ const PF_DATA = {
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:69,disc:41,code:'XMAS',url:'https://toponetrader.com'},
     {cat:'2-Step',name:'FundedSquad',plan:'2-Step Fast',logo:'https://www.google.com/s2/favicons?domain=fundedsquad.com&sz=128',base:129,disc:45.15,code:'XMAS',url:'https://fundedsquad.com/?squad=1302'},
     {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:89,disc:58,code:'BOGO35',url:'https://calvorofunding.com'},
-    {cat:'2-Step',name:'FundedElite',plan:'Lite 2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedelite.com&sz=128',base:39,disc:25.35,code:'MAY35',url:'https://app.fundedelite.com?aff=AFF8975253'},
+    {cat:'2-Step',name:'FundedElite',plan:'Lite 2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedelite.com&sz=128',base:39,disc:25.35,code:'',auto:true,url:'https://app.fundedelite.com?aff=AFF8975253'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:89,disc:89,code:'',url:'https://ftmo.com'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:29,disc:29,code:'',url:'https://mavenfunding.com'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:105,disc:105,code:'HUNT',url:'https://larkfunding.com'},
@@ -5225,8 +5225,8 @@ Futures Accounts — Futures Flex: 50% OFF. All other Futures accounts: 10% OFF.
   {id:'funded-elite',
   market:'CFD',
   rating:4.4,reviewCount:746,tpWarn:true,tpDist:[77,7,4,3,9],
-  discount:'35% OFF First Challenge',discountCode:'MAY35',
-  badge:'🔄 Free Retry · Start for $5 · Use Code: MAY35 · 35% OFF First Challenge',
+  discount:'35% OFF First Challenge',discountCode:'',
+  badge:'🔄 Free Retry · Start for $5 · 35% OFF First Challenge · No Code Needed',
   founded:2023,country:'IT',
   logo:'https://www.google.com/s2/favicons?domain=fundedelite.com&sz=128',
   name:'FundedElite',emoji:'🎯',
@@ -5242,7 +5242,7 @@ Futures Accounts — Futures Flex: 50% OFF. All other Futures accounts: 10% OFF.
   websiteUrl:'https://app.fundedelite.com?aff=AFF8975253',
   about:`FundedElite is an Italian prop firm founded in November 2023 by CEO Christian Habibi. They offer 6 challenge types including their standout Flash Activation model where you start trading for just $5 and only pay the full activation fee after you pass. Every Standard challenge includes a free automatic Second Chance — if you breach, you restart Phase 1 at no extra cost. The firm is directly licensed by MetaQuotes (MT5) and TradeLocker with no white-label intermediaries. Over $2.1M paid out to traders, $2,200 average payout processed in under 24 hours. 34% average pass rate across all challenges. Accounts fully customizable at checkout: choose drawdown limit, leverage (1:30–1:100), payout frequency (3–21 days), and profit split (up to 95%).
 
-🎯 DISCOUNT: Use code MAY35 at checkout for 35% OFF your first challenge.`,
+🎯 DISCOUNT: 35% OFF your first challenge through our link. No code needed.`,
   headquarters:'Latina, Italy — Quantum SRLS',
   platforms:'MetaTrader 5 (MT5), TradeLocker',
   instruments:'Forex, Metals, Indices, Crypto, Commodities, Stocks',
@@ -5322,7 +5322,7 @@ Futures Accounts — Futures Flex: 50% OFF. All other Futures accounts: 10% OFF.
     {rule:'Trade Duration Rule',detail:'Minimum 3-minute trade duration required by default. Trades closed in under 3 minutes may be voided. Scalping add-on (purchasable at checkout) reduces this to 30 seconds minimum.',type:'warning'},
     {rule:'IP Address Policy',detail:'Trading from an unregistered IP address may result in account breach. If you use a VPN, VPS, or change your IP, register it in your dashboard before placing trades.',type:'warning'},
     {rule:'News Trading',detail:'Fully allowed on all account types. No restriction windows around high-impact events.',type:'allowed'},
-    {rule:'Discount Code',detail:'Use code MAY35 at checkout for 35% OFF your first challenge.',type:'allowed'},
+    {rule:'Discount',detail:'35% OFF your first challenge through our link. No code needed.',type:'allowed'},
   ]
 },
   {id:'funded-trading-plus',
@@ -11476,7 +11476,7 @@ function openFirmDetail(id) {
     <!-- ── CHALLENGES ── -->
     <div id="ov-challenges" class="firm-ov-panel">
       <div class="challenges-intro">
-        🎯 <span><strong style="color:var(--text)">Choose your challenge below.</strong> Compare plans, copy your discount code, then click <em>Buy Now</em> to go directly to ${f.name}'s checkout with your discount applied.</span>
+        🎯 <span><strong style="color:var(--text)">Choose your challenge below.</strong> Compare plans, ${f.discountCode?'copy your discount code, then ':''}click <em>Buy Now</em> to go directly to ${f.name}'s checkout${f.discountCode?' with your discount applied':''}.</span>
       </div>
       ${(()=>{
         const groups = {};
@@ -11586,7 +11586,7 @@ function openFirmDetail(id) {
         ${(ex.rules||[]).map(r=>`
           <div class="rule-item ${r.type}">
             <div class="rule-icon">${ico[r.type]||'ℹ️'}</div>
-            <div><div class="rule-name">${r.rule}</div><div class="rule-detail">${r.detail}</div></div>
+            <div><div class="rule-name">${r.rule}</div><div class="rule-detail">${r.detail||''}</div></div>
           </div>`).join('')}
       </div>
       <div style="margin-top:16px;padding:13px;background:rgba(229,62,62,.06);border:1px solid rgba(229,62,62,.18);border-radius:10px;font-size:12px;color:var(--muted)">
