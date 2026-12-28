@@ -7273,7 +7273,7 @@ function firmCardHTML(f, showScore) {
   const split = (f.profitSplit||'-').split(/\s*\(/)[0];
   const accent = f.color || '#F5C518';
   const offer = pm
-    ? `<div class="fc2-off"><b>${pm[1]}%</b><span>OFF</span></div>`
+    ? `<div class="fc2-off"><b>${pm[1]}%</b><span>${/^up ?to/i.test(f.discount)?'MAX OFF':'OFF'}</span></div>`
     : (f.discount?`<div class="fc2-off txt"><b>${f.discount}</b></div>`:'');
   const safeCode = (f.discountCode||'').replace(/'/g,"\\'");
   return `
