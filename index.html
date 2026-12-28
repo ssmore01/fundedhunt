@@ -7380,7 +7380,7 @@ function hxRenderLive(){
    +'<div class="hx-id"><div class="hx-lg"><span style="background:'+d.c+'">'+d.m+'</span><img src="https://www.google.com/s2/favicons?domain='+d.dom+'&sz=128" alt="" style="opacity:0" onload="if(this.naturalWidth>=20)this.style.opacity=1" onerror="this.style.display=\'none\'"></div>'
    +'<div><div class="hx-nm">'+d.n+'</div><div class="hx-sm">'+(f?(f.rating+'★ · trust '+f.trustScore+'/100'+(f.tpWarn?' ⚠':'')):'Verified deal')+'</div></div></div>'
    +'<div class="hx-pre">'+((d.pre||'')+' '+(d.type==='bogo'?'':'DISCOUNT')).trim()+'</div>'
-   +'<div class="hx-big hx-gt">'+hxShort(d)+(d.type==='bogo'?'':'<span class="hx-from" style="-webkit-text-fill-color:var(--muted)"> OFF</span>')+'</div>'+(from&&d.type!=='bogo'?'<div class="hx-sm" style="margin-top:8px">From <b style="color:var(--text)">$'+fhPx(from)+'</b> for a 10K account, after code</div>':'')
+   +'<div class="hx-big hx-gt">'+hxShort(d)+(d.type==='bogo'?'':'<span class="hx-from" style="-webkit-text-fill-color:var(--muted)"> OFF</span>')+'</div>'+(from&&d.type!=='bogo'?'<div class="hx-sm" style="margin-top:8px">From <b style="color:var(--text)">$'+fhPx(from)+'</b> for a 10K account'+(d.codes.some(function(c){return c[1];})?', after code':', after discount')+'</div>':'')
    +'<div class="hx-desc">'+d.desc+'</div>'
    +'<div class="hx-codes">'+codes+'<button class="hx-btn g s" onclick="hxGo('+(_hxI%D.length)+')">Get this deal →</button></div>'
    +'<div class="hx-bar"><i></i></div>'
