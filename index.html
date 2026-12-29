@@ -7413,7 +7413,7 @@ const FIRMS=[
   tagline:'Up to 75% OFF, No Code Needed · 1-Step from $19 · 24-Hour Payout Guarantee · Up to $300K',
   website:'fundedtradermarkets.com',
   minCapital:'$5,000',maxCapital:'$300,000',
-  maxFunding:'$300,000',
+  maxFunding:'$1,000,000 (maximum allocation stated by the firm)',
   profitSplit:'Up to 90%',
   payoutSpeed:'24-hour payout guarantee',
   payoutFreq:'On-demand',
@@ -7423,7 +7423,7 @@ const FIRMS=[
   websiteUrl:'https://fundedtradermarkets.com/ref/fundedhunt',
   about:`Funded Trader Markets is a newer prop trading firm that contracts through Formed Technologies INT FZCO in the UAE, with registrations listed in Cyprus, the UAE and Saint Lucia. It runs 1-Step (Nitro and Infinity), 2-Step Plus and Instant funding (Standard, Pro and Plus), on MT5, cTrader, TradeLocker and Match-Trade. Payouts are on-demand and the firm promises a 24-hour payout window, paying double the reward if it is late. Rewards are paid in crypto or through Rise Works. The firm's own site claims $9.31M paid across 6,451+ rewards with traders in 180+ countries. These are the firm's claims and we have not independently verified them. All accounts are simulated.
 
-🎯 CURRENT OFFER: UP TO 75% OFF through the FundedHunt link, no coupon code needed. Christmas deals on their site: $50K 1-Step Nitro $99, $25K 2-Step Plus $87 and $25K Instant Standard $79, applied automatically at checkout, up to 5 times per customer. The firm also advertises a first $5K account for $9 with code SANTA (first purchase only, on Nitro, 2-Step Plus or Instant Standard). Discounts differ by plan and size: Instant Standard and Pro are about 44% to 55% off, and 1-Step Infinity has no discount. Prices checked 28 Dec 2026.`,
+🎯 CURRENT OFFER: UP TO 75% OFF through the FundedHunt link, no coupon code needed. Christmas deals on their site: $50K 1-Step Nitro $99, $25K 2-Step Plus $87 and $25K Instant Standard $79, applied automatically at checkout, with a limit on uses per customer. The firm also advertises a first $5K account for $9 with code SANTA (first purchase only, on Nitro, 2-Step Plus or Instant Standard). Discounts differ by plan and size: Instant Standard and Pro are about 44% to 55% off, and 1-Step Infinity has no discount. Prices checked 29 Dec 2026.`,
   headquarters:'UAE (Formed Technologies INT FZCO) / Cyprus / Saint Lucia',
   platforms:'MT5, cTrader, TradeLocker, Match-Trade',
   instruments:'Forex, Commodities, Crypto, Indices',
@@ -7457,7 +7457,7 @@ const FIRMS=[
     '⚠️ The firm\'s own pages contradict each other on some rules, so rule transparency is only partial',
     '✅ Registrations listed in Cyprus, the UAE and Saint Lucia',
     '✅ 24-hour payout guarantee with double reward if late',
-    '✅ Firm reports $9.31M paid to 6,451+ rewards (self-reported, unverified)',
+    '✅ Firm reports $13.25M paid in rewards (self-reported, unverified)',
   ],
   challenges:[
     {size:'$5K',plan:'Nitro (1-Step)',fee:'$80',sale:'$20',target:'10%',daily:'4%',maxDD:'6% (Trailing Lock)',split:'Up to 90%',payout:'On-demand',popular:false,scalping:true,news:true,weekend:true},
@@ -7494,9 +7494,9 @@ const FIRMS=[
     {size:'$100K',plan:'Plus (Instant)',fee:'$884',sale:'$442',target:'None (Instant)',daily:'3%',maxDD:'6% (Trailing)',split:'80%',payout:'On-demand',popular:false,scalping:true,news:true,weekend:true},
   ],
   rules:[
-    {rule:'Current Offer: Up to 75% OFF, No Code',detail:'Open the firm through the FundedHunt link and the discount is applied automatically. Christmas deals ($50K Nitro $99, $25K 2-Step $87, $25K Instant Standard $79) can be used up to 5 times. First $5K account $9 with code SANTA, first purchase only. Promotions can end at any time.',type:'allowed'},
+    {rule:'Current Offer: Up to 75% OFF, No Code',detail:'Open the firm through the FundedHunt link and the discount is applied automatically. Christmas deals ($50K Nitro $99, $25K 2-Step $87, $25K Instant Standard $79) have a per-customer use limit. First $5K account $9 with code SANTA, first purchase only. Promotions can end at any time.',type:'allowed'},
     {rule:'1-Step Nitro Targets and Drawdown',detail:'10% profit target, 4% daily drawdown and a 6% overall drawdown labeled Trailing Lock. A consistency rule applies (the firm lists 45% to 50% depending on the page). No activation fee.',type:'requirement'},
-    {rule:'1-Step Infinity',detail:'9% profit target, 3% max loss (static), 3% daily loss. No consistency rule and no minimum trading days. Daily payouts with a $250 payout cap, buffer from 2%, minimum payout $50. The firm also shows an Infinity Plus option without cap and buffer for an extra fee.',type:'requirement'},
+    {rule:'1-Step Infinity',detail:'9% profit target, 3% max loss (static), 3% daily loss. No consistency rule and no minimum trading days. Daily payouts with a $250 payout cap, buffer from 2%, minimum payout $50. The firm also shows an Infinity Plus option without cap and buffer from $15 extra.',type:'requirement'},
     {rule:'2-Step Plus',detail:'Phase 1 target 8%, Phase 2 target 5%, 4% daily drawdown, 10% overall drawdown (Balance Based), no time limit, no consistency rule in any phase. Minimum trading days are 3 on evaluation and 5 on simulated funded accounts.',type:'requirement'},
     {rule:'Instant Accounts',detail:'Available in Standard, Pro and Plus variants with 3% daily drawdown. Trailing limit: Standard 5%, Pro 3%, Plus 6%. A consistency rule applies. Profit split up to 80%.',type:'requirement'},
     {rule:'Profit Split',detail:'Up to 90% on evaluation programs, up to 80% on Instant. The firm\'s pages show 70%, 80% and 90% in different places, so confirm the split for your exact program at checkout.',type:'warning'},
