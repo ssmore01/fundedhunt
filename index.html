@@ -1255,7 +1255,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
         {n:'FXIFY',dom:'fxify.com',c:'#F97316',m:'FX',type:'pct',pre:'UP TO',big:'40',u:'% OFF',desc:'Enter BOTH codes. CFD: 27% off + free add-ons · Futures: 35% off, 40% on first challenge',codes:[['Affiliate code (enter too)','HUNT'],['CFD · 27%','NEW27'],['Futures · 35%','DEC35'],['Futures first challenge · 40%','WELCOME40']],url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'Blue Guardian',dom:'blueguardian.com',c:'#1D4ED8',m:'BG',type:'pct',pre:'FLAT',big:'40',u:'% OFF',desc:'40% off CFD and Futures with code HUNT · Buy 4 futures, get the 5th free',codes:[['','HUNT']],url:'https://blueguardian.com/?afmc=HUNT',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'Atlas Funded',dom:'atlasfunded.com',c:'#0EA5E9',m:'AF',type:'pct',pre:'FLAT',big:'50',u:'% OFF',desc:'Flat 50% OFF all challenges',codes:[['','HUNT']],url:'https://app.atlasfunded.com/?afmc=hunt',ap:'All challenge types',kind:'Percentage off'},
-        {n:'Alpha Capital',dom:'alphacapitalgroup.uk',c:'#2D5BE3',m:'AC',type:'pct',pre:'FLAT',big:'50',u:'% OFF',desc:'50% off your first purchase on Direct, 1-Step and 2-Step',codes:[['','HUNT50']],url:'https://app.alphacapitalgroup.uk/signup/HUNT50',ap:'First purchase',kind:'Percentage off'},
+        {n:'Alpha Capital',dom:'alphacapitalgroup.uk',c:'#2D5BE3',m:'AC',type:'pct',pre:'FLAT',big:'50',u:'% OFF',desc:'50% off your first CFD purchase. Alpha Futures: code ALPHA50 at alpha-futures.com',codes:[['','HUNT50']],url:'https://app.alphacapitalgroup.uk/signup/HUNT50',ap:'First purchase',kind:'Percentage off'},
         {n:'AquaFunded',dom:'aquafunded.com',c:'#06B6D4',m:'AQ',type:'pct',pre:'FLAT',big:'35',u:'% OFF',desc:'New Year Sale: 35% off every CFD and futures account',codes:[['','NEWYEAR']],url:'https://www.aquafunded.com/?afmc=6ty',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'Finotive Funding',dom:'finotivefunding.com',c:'#4F46E5',m:'FF',type:'pct',pre:'FLAT',big:'25',u:'% OFF',desc:'25% off all challenges',codes:[['','FUNDEDHUNT']],url:'https://finotivefunding.com/FUNDEDHUNT',ap:'All challenge types',kind:'Percentage off'}
       ];
@@ -5088,6 +5088,83 @@ const FIRMS=[
     {rule:'40% Best Day Rule (Funded Only)',detail:'On all funded accounts, no single trading day can account for more than 40% of total gross profit in the payout qualification period. This does NOT apply during the evaluation phase.',type:'warning'},
     {rule:'News Trading - Evaluation',detail:'Fully allowed on all account types during evaluation. No restrictions.',type:'allowed'},
     {rule:'Expert Advisors (EAs)',detail:'Allowed on MT5 only. Must submit EX5 and MQ5 source files to Alpha Capital for approval before using. Third-party or shared EAs that replicate other traders strategies are flagged.',type:'warning'},
+  ]
+},
+  {id:'alpha-futures',
+  market:'Futures',
+  rating:4.4,reviewCount:6000,tpWarn:true,tpDist:[85,5,1,0.5,8],
+  discount:'Up to 50% OFF',discountCode:'ALPHA50',
+  badge:'Up to 50% OFF futures · Code: ALPHA50',
+  founded:2023,country:'UK',
+  logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',
+  name:'Alpha Futures',emoji:'🔺',
+  color:'#2D5BE3',bg:'linear-gradient(135deg,#000818,#001040)',
+  tagline:'Zero, Standard, Advanced and Direct futures accounts · EOD drawdown',
+  minCapital:'$5,000',maxCapital:'$200,000',
+  maxFunding:'$750K (firm figure)',
+  profitSplit:'90%',
+  payoutSpeed:'See firm terms',
+  payoutFreq:'See firm terms',
+  drawdown:'End of day trailing (static on OPS 003)',
+  phases:'Zero | Standard | Advanced | Direct | OPS 002 | OPS 003',
+  allowScalping: true,allowNews: true,allowSwing: true,
+  website:'alpha-futures.com',
+  websiteUrl:'https://alpha-futures.com/',
+  about:`Alpha Futures is the futures firm in Alpha Group, offering Zero, Standard and Advanced one-step evaluations, Direct accounts with no evaluation, and limited OPS plans.
+
+🎯 CURRENT OFFERS: ALPHA50 gives 50% OFF Standard, Advanced and Direct. ALPHA40 gives 40% OFF Zero. DAILY gives 30% OFF OPS 002. STATIC gives 50% OFF OPS 003. On monthly plans the discount is on the first payment only. Prices checked 29 Dec 2026.`,
+  headquarters:'10 Lower Thames Street, London EC3R 6AF, UK - Company No. 13719951',
+  platforms:'MetaTrader 5 (MT5), cTrader, DXTrade, TradeLocker',
+  instruments:'40+ instruments - Forex, Metals (Gold, Silver), Indices, Energies',
+  leverage:'1:100 Alpha Pro | 1:30 Direct, Alpha One, Swing',
+  minTradingDays:'No minimum trading days required',
+  scaling:'10% gain on initial balance = +10% scale-up. Repeatable up to $2M. Min 5 trading days on scaled accounts before next payout.',
+  pros:[
+    'Up to 50% OFF with the firm public codes',
+    '90% profit split on the main plans',
+    'End of day drawdown',
+    'No consistency rule on Zero evaluations',
+    'Direct accounts skip the evaluation',
+    'Static drawdown option on OPS 003',
+  ],
+  cons:[
+    'Zero, Standard and Advanced are monthly subscriptions',
+    'Discount is on the first monthly payment only',
+    'Consistency rule on Standard (50%) and Advanced (40%) evaluations',
+    'HUNT50 does not work on futures',
+    'Payout caps apply',
+  ],
+  trustScore:50,
+  trustItems:[
+    '✅ Part of Alpha Group',
+    '✅ Published futures rules and prices',
+    '⚠️ Trustpilot rating withheld, not independently checked by us',
+  ],
+  challenges:[
+    {size:'$25K', plan:'Zero (ALPHA40)', fee:'$89/mo', sale:'$53.40/mo', target:'$1,500', daily:'$500', maxDD:'$1,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Zero (ALPHA40)', fee:'$169/mo', sale:'$101.40/mo', target:'$3,000', daily:'$1,000', maxDD:'$2,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Zero (ALPHA40)', fee:'$279/mo', sale:'$167.40/mo', target:'$6,000', daily:'$2,000', maxDD:'$3,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Standard (ALPHA50)', fee:'$149/mo', sale:'$74.50/mo', target:'$3,000', daily:'None', maxDD:'$2,000', split:'90%', payout:'See firm terms', popular:true, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Standard (ALPHA50)', fee:'$249/mo', sale:'$124.50/mo', target:'$6,000', daily:'None', maxDD:'$3,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Standard (ALPHA50)', fee:'$349/mo', sale:'$174.50/mo', target:'$9,000', daily:'None', maxDD:'$4,500', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Advanced (ALPHA50)', fee:'$209/mo', sale:'$104.50/mo', target:'$4,000', daily:'None', maxDD:'$1,750', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Advanced (ALPHA50)', fee:'$349/mo', sale:'$174.50/mo', target:'$8,000', daily:'None', maxDD:'$3,500', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Advanced (ALPHA50)', fee:'$489/mo', sale:'$244.50/mo', target:'$12,000', daily:'None', maxDD:'$5,250', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Direct (ALPHA50)', fee:'$349', sale:'$174.50', target:'No evaluation', daily:'$500', maxDD:'$1,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Direct (ALPHA50)', fee:'$519', sale:'$259.50', target:'No evaluation', daily:'$1,000', maxDD:'$2,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Direct (ALPHA50)', fee:'$689', sale:'$344.50', target:'No evaluation', daily:'$2,000', maxDD:'$3,000', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Direct (ALPHA50)', fee:'$859', sale:'$429.50', target:'No evaluation', daily:'$3,000', maxDD:'$4,500', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'OPS 002 (DAILY)', fee:'$329', sale:'$230.30', target:'$4,000', daily:'None', maxDD:'$1,750', split:'See firm terms', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'OPS 003 Static (STATIC)', fee:'$70', sale:'$35', target:'$400', daily:'None', maxDD:'$200', split:'See firm terms', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'OPS 003 Static (STATIC)', fee:'$110', sale:'$55', target:'$800', daily:'None', maxDD:'$400', split:'See firm terms', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$15K', plan:'OPS 003 Static (STATIC)', fee:'$190', sale:'$95', target:'$1,200', daily:'None', maxDD:'$600', split:'See firm terms', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+  ],
+  rules:[
+    {rule:'Current Offers',detail:'ALPHA50 (Standard, Advanced, Direct), ALPHA40 (Zero), DAILY (OPS 002), STATIC (OPS 003).',type:'allowed'},
+    {rule:'Drawdown',detail:'End of day trailing maximum loss limit. OPS 003 uses static drawdown.',type:'requirement'},
+    {rule:'Consistency',detail:'Evaluation: Zero none, Standard 50%, Advanced 40%. Qualified: Zero and Standard 40%, Direct 20%, Advanced none.',type:'warning'},
+    {rule:'News',detail:'No restriction on evaluations and Advanced Qualified. Zero, Standard and Direct Qualified: no orders 2 minutes either side of high impact news.',type:'warning'},
+    {rule:'Payouts',detail:'Zero, Standard and Advanced need 5 winning days of $200+. Up to 4 requests a month, within plan caps.',type:'requirement'},
   ]
 },
   {id:'fxify',
@@ -10398,6 +10475,7 @@ const KNOWN_FIRMS = [
   {id:'fxify-futures',name:'FXIFY Futures',emoji:'⚡'},
   {id:'e8-markets',name:'E8 Markets',emoji:'8️⃣'},
   {id:'alpha-capital',name:'Alpha Capital',emoji:'🔺'},
+  {id:'alpha-futures',name:'Alpha Futures',emoji:'🔺'},
   {id:'cti',name:'City Traders Imperium',emoji:'🎓'},
   {id:'funded-trading-plus',name:'Funded Trading Plus',emoji:'🌍'},
   {id:'funderpro',name:'FunderPro',emoji:'💠'},
@@ -11216,6 +11294,26 @@ const FIRM_EXTRA = {
     {rule:'40% Best Day Rule (Funded Only)',detail:'On all funded accounts, no single trading day can account for more than 40% of total gross profit in the payout qualification period. This does NOT apply during the evaluation phase.',type:'warning'},
     {rule:'News Trading - Evaluation',detail:'Fully allowed on all account types during evaluation. No restrictions.',type:'allowed'},
     {rule:'Expert Advisors (EAs)',detail:'Allowed on MT5 only. Must submit EX5 and MQ5 source files to Alpha Capital for approval before using. Third-party or shared EAs that replicate other traders strategies are flagged.',type:'warning'}
+  ]
+ },
+ 'alpha-futures':{
+  about:`Alpha Futures is the futures firm in Alpha Group, offering Zero, Standard and Advanced one-step evaluations, Direct accounts with no evaluation, and limited OPS plans.
+
+🎯 CURRENT OFFERS: ALPHA50 gives 50% OFF Standard, Advanced and Direct. ALPHA40 gives 40% OFF Zero. DAILY gives 30% OFF OPS 002. STATIC gives 50% OFF OPS 003. On monthly plans the discount is on the first payment only. Prices checked 29 Dec 2026.`,
+  headquarters:'London, UK',
+  platforms:'AlphaTrader, TradingView, WealthCharts, Quantower, DeepChart',
+  instruments:'Futures contracts such as ES and NQ',
+  leverage:'Contract limits by account size',
+  minTradingDays:'1 (Zero) | 2 (Standard) | 3 (Advanced)',
+  scaling:'See firm terms',
+  pros:['Up to 50% OFF with the firm public codes','90% profit split on the main plans','End of day drawdown','No consistency rule on Zero evaluations','Direct accounts skip the evaluation','Static drawdown option on OPS 003'],
+  cons:['Zero, Standard and Advanced are monthly subscriptions','Discount is on the first monthly payment only','Consistency rule on Standard (50%) and Advanced (40%) evaluations','HUNT50 does not work on futures','Payout caps apply'],
+  rules:[
+    {rule:'Current Offers',detail:'ALPHA50 (Standard, Advanced, Direct), ALPHA40 (Zero), DAILY (OPS 002), STATIC (OPS 003).',type:'allowed'},
+    {rule:'Drawdown',detail:'End of day trailing maximum loss limit. OPS 003 uses static drawdown.',type:'requirement'},
+    {rule:'Consistency',detail:'Evaluation: Zero none, Standard 50%, Advanced 40%. Qualified: Zero and Standard 40%, Direct 20%, Advanced none.',type:'warning'},
+    {rule:'News',detail:'No restriction on evaluations and Advanced Qualified. Zero, Standard and Direct Qualified: no orders 2 minutes either side of high impact news.',type:'warning'},
+    {rule:'Payouts',detail:'Zero, Standard and Advanced need 5 winning days of $200+. Up to 4 requests a month, within plan caps.',type:'requirement'}
   ]
  },
  'instant-funding':{
@@ -16819,7 +16917,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <option>FTMO</option><option>FundedNext</option><option>FundedNext Futures</option><option>FundingPips</option>
         <option>E8 Markets</option><option>FXIFY</option><option>Topstep</option>
         <option>Apex Trader Funding</option><option>The5ers</option><option>Alpha Capital Group</option>
-        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>FXIFY Futures (Futureify)</option><option>AquaFunded Futures</option><option>Top One Futures</option><option>FTMO Futures</option><option>MyFundedFutures</option>
+        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>FXIFY Futures (Futureify)</option><option>AquaFunded Futures</option><option>Top One Futures</option><option>Alpha Futures</option><option>FTMO Futures</option><option>MyFundedFutures</option>
         <option>Lark Funding</option><option>FundedFirm</option>
         <option>The Funded Room</option><option>Funded Friday</option><option>Top One Trader</option>
         <option>AquaFunded</option><option>Finotive Funding</option><option>Pipstone Capital</option>
