@@ -1338,7 +1338,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
     <div class="pfx-chips pfx-sorts" id="pfx-sorts"></div>
     <div class="pfx-bar"><input id="pfx-q" type="search" placeholder="Search a firm" aria-label="Search a firm" oninput="pfRender()"><label><input type="checkbox" id="pfx-safe" onchange="pfRender()"> Trust 70+ only</label></div>
     <div id="pf-results" aria-live="polite"></div>
-    <p class="pfx-note">Each firm shows its cheapest plan. Open "more plans" for the rest. Confirm the final price and code at checkout.</p>
+    <p class="pfx-note">Each firm shows its cheapest plan. Open "more plans" for the rest. Euro fees are ranked at an approximate exchange rate. Confirm the final price and code at checkout.</p>
   </div>
 </div>
 
@@ -1389,6 +1389,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
 <script>
 const PF_DATA = {
   '5k': [
+    {cat:'Instant',name:'FTMO',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:169,disc:169,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:64,disc:26,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:69,disc:28,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'Instant',name:'Top One Trader',plan:'Instant Prime',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:94,disc:19,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
@@ -1510,6 +1511,9 @@ const PF_DATA = {
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:60,disc:60,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '10k': [
+    {cat:'1-Step',name:'FTMO',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:79,disc:79,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:89,disc:89,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'Instant',name:'FTMO',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:339,disc:339,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:107,disc:54,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:162,disc:81,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'Instant',name:'Top One Trader',plan:'Instant Prime',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:223,disc:67,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
@@ -1621,11 +1625,13 @@ const PF_DATA = {
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:89,disc:80,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'2-Step',name:'FundedElite',plan:'Lite 2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedelite.com&sz=128',base:39,disc:25.35,code:'',auto:true,url:'https://app.fundedelite.com?aff=AFF8975253'},
-    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:89,disc:89,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:29,disc:29,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:105,disc:105,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '25k': [
+    {cat:'1-Step',name:'FTMO',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:199,disc:199,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:250,disc:250,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'Instant',name:'FTMO',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:749,disc:749,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:215,disc:108,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:209,disc:105,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'Instant',name:'Top One Trader',plan:'Instant Prime',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:296,disc:89,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
@@ -1727,12 +1733,14 @@ const PF_DATA = {
     {cat:'2-Step',name:'For Traders',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:205,disc:174.25,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:179,disc:161,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
-    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:249,disc:249,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:88,disc:88,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:149,disc:126.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:175,disc:175,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '50k': [
+    {cat:'1-Step',name:'FTMO',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:319,disc:319,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:345,disc:345,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'Instant',name:'FTMO',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:1499,disc:1499,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:286,disc:143,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:435,disc:218,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'Instant',name:'Top One Trader',plan:'Instant Prime',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:410,disc:123,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
@@ -1830,12 +1838,14 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:299,disc:230.23,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:249,disc:191.73,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:299,disc:269,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
-    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:345,disc:345,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:129,disc:129,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:235,disc:199.75,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:280,disc:280,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '100k': [
+    {cat:'1-Step',name:'FTMO',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:499,disc:399,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:540,disc:439,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'Instant',name:'FTMO',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:2999,disc:2999,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:575,disc:345,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:541,disc:325,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'Instant',name:'Top One Trader',plan:'Instant Prime',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:798,disc:319,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
@@ -1927,12 +1937,13 @@ const PF_DATA = {
     {cat:'2-Step',name:'The Funded Room',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:149,disc:149,code:'',url:'https://thefundedroom.com/dashboard'},
     {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:440,disc:440,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:269,disc:161.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
-    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:540,disc:540,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:299,disc:299,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:349,disc:296.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:370,disc:370,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '200k': [
+    {cat:'1-Step',name:'FTMO',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:999,disc:999,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
+    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:1080,disc:1080,code:'',cur:'€',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step Flash',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:1079,disc:647,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro ($150K account)',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:863,disc:518,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader',alt:true},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Pro ($300K account)',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:1398,disc:839,code:'XMAS',url:'https://toponetrader.com/?linkId=lp_148658&sourceId=hunt&tenantId=toponetrader',alt:true},
@@ -1998,7 +2009,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:919,disc:707.63,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:795,disc:636,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'Funded Trading Plus',plan:'Experienced (1-Step)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:849,disc:764,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
-    {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:1080,disc:1080,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:750,disc:750,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ]
 };
@@ -2016,12 +2026,14 @@ var PF_SORTS = {low:'Price: Low to High', high:'Price: High to Low', trust:'High
 function pfEsc(v){ return String(v==null?'':v).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 function pfFirm(name){ return FIRMS.find(function(f){ return f.market!=='Futures' && cmpPfName(f)===name; }); }
 function pfOff(r){ return r.base>r.disc ? Math.round((1-r.disc/r.base)*100) : 0; }
-function pfMoney(n){ return '$' + (n%1 ? n.toFixed(2) : n.toLocaleString('en-US')); }
+function pfMoney(n,c){ return (c||'$') + (n%1 ? n.toFixed(2) : n.toLocaleString('en-US')); }
+// euro fees are converted only to rank them against dollar fees (approx. rate, Dec 2026)
+function pfV(r){ return r.disc*(r.cur==='€'?1.07:1); }
 function pfTrust(f){ var t=f&&f.trustScore; return t ? '<span class="pfx-t '+(t>=70?'g':t>=50?'y':'r')+'">Trust '+t+'</span>' : ''; }
 function pfRules(f, r){
   if(!f) return null;
   var size='$'+pfCurrent.toUpperCase(), words=function(x){ return x.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); }, pw=words(r.plan);
-  var m=(f.challenges||[]).filter(function(h){ return h.size===size && Math.abs(parseFloat(h.fee.replace(/[$,]/g,''))-r.base)<0.6; });
+  var m=(f.challenges||[]).filter(function(h){ return h.size===size && Math.abs(parseFloat(h.fee.replace(/[$€,]/g,''))-r.base)<0.6; });
   m.sort(function(a,b){ var n=function(h){ return words(h.plan).filter(function(w){ return pw.indexOf(w)>-1; }).length; }; return n(b)-n(a); });
   return m[0]||null;
 }
@@ -2038,41 +2050,41 @@ function pfGroups(type, withAlt){
     var rows=g[n].sort(function(a,b){ return (!!a.alt)-(!!b.alt) || a.disc-b.disc; });
     var f=pfFirm(n);
     return {name:n, f:f, rows:rows, r:rows[0], t:(f&&f.trustScore)||0};
-  }).filter(function(x){ return withAlt || !x.r.alt; }).sort(function(a,b){ return a.r.disc-b.r.disc; });
+  }).filter(function(x){ return withAlt || !x.r.alt; }).sort(function(a,b){ return pfV(a.r)-pfV(b.r); });
 }
 
 function pfRender() {
   var box=document.getElementById('pf-results'); if(!box) return;
   document.getElementById('pfx-types').innerHTML = Object.keys(PF_TYPES).map(function(t){
     var g=pfGroups(t);
-    return '<button type="button" data-type="'+t+'" aria-pressed="'+(t===pfType)+'" class="'+(t===pfType?'on':'')+'"><b>'+t+'</b><span>'+PF_TYPES[t]+'</span><span>'+(g.length?'from '+pfMoney(g[0].r.disc):'not sold at this size')+'</span></button>';
+    return '<button type="button" data-type="'+t+'" aria-pressed="'+(t===pfType)+'" class="'+(t===pfType?'on':'')+'"><b>'+t+'</b><span>'+PF_TYPES[t]+'</span><span>'+(g.length?'from '+pfMoney(g[0].r.disc,g[0].r.cur):'not sold at this size')+'</span></button>';
   }).join('');
   var chips=function(obj, cur, attr){ return Object.keys(obj).map(function(k){ return '<button type="button" data-'+attr+'="'+k+'" aria-pressed="'+(k===cur)+'" class="'+(k===cur?'on':'')+'">'+obj[k]+'</button>'; }).join(''); };
   document.getElementById('pfx-sizes').innerHTML = chips({'5k':'$5K','10k':'$10K','25k':'$25K','50k':'$50K','100k':'$100K','200k':'$200K'}, pfCurrent, 'size');
   document.getElementById('pfx-sorts').innerHTML = chips(PF_SORTS, pfSort, 'sort');
 
   var all=pfGroups(pfType);
-  var picks=[['Best pick: cheapest with trust 70+', all.find(function(x){ return x.t>=70; }), 'hero'], ['Lowest price', all[0], ''], ['Most trusted', all.slice().sort(function(a,b){ return b.t-a.t || a.r.disc-b.r.disc; })[0], '']];
+  var picks=[['Best pick: cheapest with trust 70+', all.find(function(x){ return x.t>=70; }), 'hero'], ['Lowest price', all[0], ''], ['Most trusted', all.slice().sort(function(a,b){ return b.t-a.t || pfV(a.r)-pfV(b.r); })[0], '']];
   document.getElementById('pfx-picks').innerHTML = picks.filter(function(p){ return p[1]; }).map(function(p){
     var x=p[1], r=x.r, rl=pfRules(x.f,r);
-    return '<div class="pfx-pick '+p[2]+'"><small>'+p[0]+'</small><div class="nm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt="">'+pfEsc(x.f?x.f.name:x.name)+' '+pfTrust(x.f)+'</div><div class="m">'+pfEsc(r.plan)+(rl&&rl.maxDD?' · max loss '+pfEsc(rl.maxDD):'')+'</div><div class="pr">'+pfMoney(r.disc)+(pfOff(r)?' <s>'+pfMoney(r.base)+'</s>':'')+'</div>'+pfAct(x.f,r)+'</div>';
+    return '<div class="pfx-pick '+p[2]+'"><small>'+p[0]+'</small><div class="nm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt="">'+pfEsc(x.f?x.f.name:x.name)+' '+pfTrust(x.f)+'</div><div class="m">'+pfEsc(r.plan)+(rl&&rl.maxDD?' · max loss '+pfEsc(rl.maxDD):'')+'</div><div class="pr">'+pfMoney(r.disc,r.cur)+(pfOff(r)?' <s>'+pfMoney(r.base,r.cur)+'</s>':'')+'</div>'+pfAct(x.f,r)+'</div>';
   }).join('');
 
   var q=document.getElementById('pfx-q').value.trim().toLowerCase(), safe=document.getElementById('pfx-safe').checked;
   var list=pfGroups(pfType,true).filter(function(x){ return (x.f?x.f.name:x.name).toLowerCase().indexOf(q)>-1 && (!safe || x.t>=70); });
   list.sort(function(a,b){
     if(!a.r.alt!==!b.r.alt) return a.r.alt?1:-1;
-    if(pfSort==='high') return b.r.disc-a.r.disc;
-    if(pfSort==='trust') return b.t-a.t || a.r.disc-b.r.disc;
-    if(pfSort==='off') return pfOff(b.r)-pfOff(a.r) || a.r.disc-b.r.disc;
-    return a.r.disc-b.r.disc;
+    if(pfSort==='high') return pfV(b.r)-pfV(a.r);
+    if(pfSort==='trust') return b.t-a.t || pfV(a.r)-pfV(b.r);
+    if(pfSort==='off') return pfOff(b.r)-pfOff(a.r) || pfV(a.r)-pfV(b.r);
+    return pfV(a.r)-pfV(b.r);
   });
   box.innerHTML = list.map(function(x,i){
     var r=x.r, rl=pfRules(x.f,r)||{}, o=pfOpen.has(x.name), more=x.rows.length-1;
     var specs=[['Target',rl.target],['Daily loss',rl.daily],['Max loss',rl.maxDD],['Split',rl.split]].map(function(v){ return '<div><i>'+v[0]+'</i>'+pfEsc(v[1]||'See firm')+'</div>'; }).join('');
-    return '<div class="pfx-row"><div class="pfx-rk">'+(r.alt?'':i+1)+'</div><div class="pfx-firm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt=""><div><b>'+pfEsc(x.f?x.f.name:x.name)+'</b><span class="p">'+pfEsc(r.plan)+'</span>'+(r.alt?'<span class="p">Different size or fee structure, not ranked</span>':'')+pfTrust(x.f)+'</div></div><div class="pfx-specs">'+specs+'</div><div class="pfx-price">'+(pfOff(r)?'<s>'+pfMoney(r.base)+'</s> <em>'+pfOff(r)+'% OFF</em>':'')+'<b>'+pfMoney(r.disc)+'</b></div>'+pfAct(x.f,r)+
+    return '<div class="pfx-row"><div class="pfx-rk">'+(r.alt?'':i+1)+'</div><div class="pfx-firm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt=""><div><b>'+pfEsc(x.f?x.f.name:x.name)+'</b><span class="p">'+pfEsc(r.plan)+'</span>'+(r.alt?'<span class="p">Different size or fee structure, not ranked</span>':'')+pfTrust(x.f)+'</div></div><div class="pfx-specs">'+specs+'</div><div class="pfx-price">'+(pfOff(r)?'<s>'+pfMoney(r.base,r.cur)+'</s> <em>'+pfOff(r)+'% OFF</em>':'')+'<b>'+pfMoney(r.disc,r.cur)+'</b></div>'+pfAct(x.f,r)+
       (more?'<button type="button" class="pfx-more" data-more="'+pfEsc(x.name)+'" aria-expanded="'+o+'">'+(o?'Hide plans':'+'+more+' more plan'+(more>1?'s':''))+'</button>':'')+
-      (o?'<div class="pfx-sub">'+x.rows.slice(1).map(function(p){ var pr=pfRules(x.f,p); return '<div class="pfx-sl"><span>'+pfEsc(p.plan)+(pr&&pr.maxDD?' · max loss '+pfEsc(pr.maxDD):'')+(p.code?' · code '+pfEsc(p.code):'')+(p.aff?' + affiliate '+pfEsc(p.aff):'')+'</span><span><b>'+pfMoney(p.disc)+'</b><a href="'+pfEsc(p.url)+'" target="_blank" rel="noopener"'+pfAttr(x.f,p)+'>Buy</a></span></div>'; }).join('')+'</div>':'')+'</div>';
+      (o?'<div class="pfx-sub">'+x.rows.slice(1).map(function(p){ var pr=pfRules(x.f,p); return '<div class="pfx-sl"><span>'+pfEsc(p.plan)+(pr&&pr.maxDD?' · max loss '+pfEsc(pr.maxDD):'')+(p.code?' · code '+pfEsc(p.code):'')+(p.aff?' + affiliate '+pfEsc(p.aff):'')+'</span><span><b>'+pfMoney(p.disc,p.cur)+'</b><a href="'+pfEsc(p.url)+'" target="_blank" rel="noopener"'+pfAttr(x.f,p)+'>Buy</a></span></div>'; }).join('')+'</div>':'')+'</div>';
   }).join('') || '<div class="pfx-empty">No firm matches. Try another size or type, or turn off a filter.</div>';
 }
 
@@ -4467,26 +4479,26 @@ const FIRMS=[
   {id:'ftmo',
   market:'CFD',
   rating:4.8,reviewCount:60694,tpDist:[92,5,0.5,0.5,2],
-  discount:'19% OFF $100K 2-Step',discountCode:'',
-  badge:'$200M+ Paid Since 2015 · 1-Step NEW · Scale to $2M · 19% OFF $100K 2-Step',
+  discount:'Up to 20% OFF 100K',discountCode:'',
+  badge:'Since 2015 · 1-Step, 2-Step and Instant · 19-20% OFF 100K Challenges',
   founded:2015,country:'Czech Republic',
   logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',
   name:'FTMO',emoji:'🏆',
   color:'#1A1A2E',bg:'linear-gradient(135deg,#0a0a1a,#1a1a2e)',
-  tagline:'Founded 2015 · $200M+ Paid · 60K+ Reviews · 4 Platforms · Scale to $2M',
-  minCapital:'$10,000',maxCapital:'$200,000',
+  tagline:'Founded 2015 · $650M+ Paid (firm figure) · CFD and Futures',
+  minCapital:'$5,000',maxCapital:'$200,000',
   maxFunding:'$2,000,000',
   profitSplit:'80-90%',
   payoutSpeed:'On-Demand (14 days minimum from first trade)',
   payoutFreq:'On-Demand after 14 days | Bi-Weekly cycle',
   drawdown:'Static (5% daily | 10% max on all accounts)',
-  phases:'1-Step Challenge (NEW) | 2-Step Challenge | 2-Step Swing',
+  phases:'1-Step | 2-Step | Instant',
   allowScalping: true,allowNews: true,allowSwing: true,
   website:'ftmo.com',
   websiteUrl:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe',
-  about:`FTMO is the gold standard of proprietary trading firms. Founded in 2015 in Prague, Czech Republic by Otakar Suffner and Marek Vencl, FTMO pioneered the modern prop trading challenge model that the entire industry now follows. With over $200 million paid to traders across 180+ countries and 60,000+ Trustpilot reviews at 4.8 out of 5, FTMO has the most proven track record of any prop firm in existence. The firm has operated continuously since 2015 through multiple market crises, industry collapses, and competitor failures without a single payout denial scandal. In 2026, FTMO launched a new 1-Step Challenge - a single-phase evaluation for traders who want the fastest path to funding without a Verification phase. The classic 2-Step Challenge remains available and includes the fee refund on first payout. A Swing account type allows weekend and news trading on funded accounts. Traders scale up to $2,000,000 through a structured Scaling Plan. Platforms include MT4, MT5, cTrader, and DXtrade. Tools include the App Suite (Trading Journal, Performance App, Equity Simulator, Mentor App) and access to Performance Coaches.
+  about:`FTMO was founded in 2015 in Prague. It offers 1-Step and 2-Step Challenges, a new Instant account and a futures program. The firm states 4.5M+ customers and $650M+ paid in rewards. CFD fees are charged in euros.
 
-🎯 AFFILIATE DEAL: Get 19% OFF on the $100K 2-Step Challenge through our affiliate link. No coupon code needed - discount applies automatically at checkout.`,
+🎯 CURRENT OFFER: The $100K 2-Step is €439 instead of €540, and the $100K 1-Step is €399 instead of €499. No code needed. Prices checked 29 Dec 2026.`,
   headquarters:'Prague, Czech Republic - FTMO s.r.o.',
   platforms:'MetaTrader 4 (MT4), MetaTrader 5 (MT5), cTrader, DXtrade',
   instruments:'Forex (44 pairs), Indices (14), Commodities (Metals/Oil), Crypto CFDs, Stocks - 200+ instruments',
@@ -4494,7 +4506,7 @@ const FIRMS=[
   minTradingDays:'4 minimum per phase (both 1-Step and 2-Step)',
   scaling:'10% net profit over 4 months (min 2 profitable) = +25% balance increase. Split rises from 80% to 90%. Up to $2M.',
   pros:[
-    '$200M+ paid to traders since 2015 - most proven payout track record in the industry',
+    '$650M+ paid to traders since 2015 - most proven payout track record in the industry',
     '4.8 out of 5 Trustpilot from 60,000+ reviews - highest rated major prop firm',
     'Founded 2015 - 10 years operating, survived every industry crisis',
     'NEW 1-Step Challenge - fastest path to FTMO funding in a single phase',
@@ -4505,7 +4517,7 @@ const FIRMS=[
     'App Suite included - Trading Journal, Performance App, Equity Simulator, Mentor App',
     'Performance Coaching available for mindset and discipline',
     'Swing account - hold positions over weekend and trade news freely on funded accounts',
-    '19% OFF $100K 2-Step Challenge through FundedHunt affiliate link',
+    '19% OFF the $100K 2-Step and 20% OFF the $100K 1-Step, no code',
     'No consistency rule on any account type',
   ],
   cons:[
@@ -4513,7 +4525,7 @@ const FIRMS=[
     'News trading restricted on funded Standard accounts - Swing accounts exempt',
     'Weekend holding not allowed on funded Standard accounts - Swing accounts exempt',
     'Minimum 4 trading days required per phase - cannot rush through in 1-2 days',
-    'Premium priced compared to newer firms - $89 minimum vs some firms at $30',
+    'Premium priced compared to newer firms - €89 minimum vs some firms at $30',
     'No instant funding option - evaluation required for all account types',
     'Aggressive risk profile (1:500 leverage) not available on all account types',
     'Not available to US traders',
@@ -4523,7 +4535,7 @@ const FIRMS=[
   trustScore:93,
   trustItems:[
     '✅ Founded 2015 - 10 years of continuous operation',
-    '✅ $200M+ paid out to traders across 180+ countries',
+    '✅ $650M+ paid out to traders across 180+ countries',
     '✅ 4.8 out of 5 Trustpilot from 60,000+ reviews - highest rated major prop firm',
     '✅ Registered Czech company - FTMO s.r.o., Prague',
     '✅ Survived every industry crisis including MyForexFunds collapse without interruption',
@@ -4538,21 +4550,21 @@ const FIRMS=[
     '⚠️ No instant funding option',
   ],
   challenges:[
-    {size:'$10K',  plan:'1-Step Challenge',    fee:'€79',  target:'10%',       daily:'3%',maxDD:'10% Trailing EOD',split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'1-Step Challenge',    fee:'€199', target:'10%',       daily:'3%',maxDD:'10% Trailing EOD',split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'1-Step Challenge',    fee:'€299', target:'10%',       daily:'3%',maxDD:'10% Trailing EOD',split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'1-Step Challenge',    fee:'€549', target:'10%',       daily:'3%',maxDD:'10% Trailing EOD',split:'80%',payout:'On-Demand',popular:true, scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'1-Step Challenge',    fee:'€999', target:'10%',       daily:'3%',maxDD:'10% Trailing EOD',split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'2-Step Challenge',    fee:'€89',  target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'2-Step Challenge',    fee:'€249', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'2-Step Challenge',    fee:'€345', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'2-Step Challenge',    fee:'€540', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:true, scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'2-Step Challenge',    fee:'€1,080',target:'10%+5%',   daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'2-Step Swing',        fee:'€89',  target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'2-Step Swing',        fee:'€249', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'2-Step Swing',        fee:'€345', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'2-Step Swing',        fee:'€540', target:'10%+5%',    daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'2-Step Swing',        fee:'€1,080',target:'10%+5%',   daily:'5%',maxDD:'10% Static',      split:'80%',payout:'On-Demand',popular:false,scalping:true,news:true,weekend:true},
+    {size:'$10K', plan:'1-Step Challenge', fee:'€79', sale:'€79', target:'10%', daily:'3%', maxDD:'10% Trailing EOD', split:'90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'1-Step Challenge', fee:'€199', sale:'€199', target:'10%', daily:'3%', maxDD:'10% Trailing EOD', split:'90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'1-Step Challenge', fee:'€319', sale:'€319', target:'10%', daily:'3%', maxDD:'10% Trailing EOD', split:'90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'1-Step Challenge', fee:'€499', sale:'€399', target:'10%', daily:'3%', maxDD:'10% Trailing EOD', split:'90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'1-Step Challenge', fee:'€999', sale:'€999', target:'10%', daily:'3%', maxDD:'10% Trailing EOD', split:'90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'2-Step Challenge', fee:'€89', sale:'€89', target:'10%+5%', daily:'5%', maxDD:'10% Static', split:'Up to 90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'2-Step Challenge', fee:'€250', sale:'€250', target:'10%+5%', daily:'5%', maxDD:'10% Static', split:'Up to 90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'2-Step Challenge', fee:'€345', sale:'€345', target:'10%+5%', daily:'5%', maxDD:'10% Static', split:'Up to 90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'2-Step Challenge', fee:'€540', sale:'€439', target:'10%+5%', daily:'5%', maxDD:'10% Static', split:'Up to 90%', payout:'On-Demand', popular:true, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'2-Step Challenge', fee:'€1,080', sale:'€1,080', target:'10%+5%', daily:'5%', maxDD:'10% Static', split:'Up to 90%', payout:'On-Demand', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Instant', fee:'€169', sale:'€169', target:'No target', daily:'3%', maxDD:'10%', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Instant', fee:'€339', sale:'€339', target:'No target', daily:'3%', maxDD:'10%', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Instant', fee:'€749', sale:'€749', target:'No target', daily:'3%', maxDD:'10%', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Instant', fee:'€1,499', sale:'€1,499', target:'No target', daily:'3%', maxDD:'10%', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Instant', fee:'€2,999', sale:'€2,999', target:'No target', daily:'3%', maxDD:'10%', split:'90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
   ],
   rules:[
     {rule:'19% OFF $100K 2-Step - Affiliate Deal',detail:'Get 19% OFF on the $100K 2-Step Challenge through the FundedHunt affiliate link. No coupon code needed - the discount applies automatically when you click Visit from FundedHunt. Regular price €540, discounted through our link.',type:'allowed'},
@@ -4571,6 +4583,67 @@ const FIRMS=[
     {rule:'Normal vs Aggressive Risk',detail:'Normal risk: 5% daily / 10% max. Aggressive risk: 10% daily / 20% max - higher fee, higher limits. Choose at purchase and cannot be changed afterward.',type:'requirement'},
     {rule:'Prohibited Strategies',detail:'Copy trading from external sources, HFT, latency arbitrage, tick scalping, and strategies designed to exploit platform vulnerabilities are all prohibited. Trading according to real market conditions required.',type:'warning'},
     {rule:'App Suite Included',detail:'All FTMO traders receive access to the App Suite: Trading Journal, Performance App (trade statistics), Equity Simulator (risk modelling), and Mentor App. No additional cost.',type:'allowed'},
+  ]
+},
+  {id:'ftmo-futures',
+  market:'Futures',
+  rating:4.8,reviewCount:60694,tpDist:[92,5,0.5,0.5,2],
+  discount:'Up to 20% OFF Pro',discountCode:'NY27',
+  badge:'New Year Sale: up to 20% OFF Pro · Code: NY27',
+  founded:2015,country:'Czech Republic',
+  logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',
+  name:'FTMO Futures',emoji:'🏆',
+  color:'#1A1A2E',bg:'linear-gradient(135deg,#0a0a1a,#1a1a2e)',
+  tagline:'Growth and Pro monthly plans · $50K to $150K · 90% Split',
+  minCapital:'$50K',maxCapital:'$150K',
+  maxFunding:'See firm terms',
+  profitSplit:'90%',
+  payoutSpeed:'See firm terms',
+  payoutFreq:'On request, capped per plan',
+  drawdown:'End of day, set in dollars by account size',
+  phases:'Growth | Pro (evaluation)',
+  allowScalping: true,allowNews: true,allowSwing: true,
+  website:'ftmo.com',
+  websiteUrl:'https://ftmo.com/en/futures/',
+  about:`FTMO Futures is FTMO's futures program, with Growth and Pro evaluations in $50K, $100K and $150K sizes, billed monthly.
+
+🎯 CURRENT OFFER: Code NY27 gives 20% OFF Pro $50K, 15% OFF Pro $100K and 10% OFF Pro $150K. Growth is not discounted. Prices checked 29 Dec 2026.`,
+  headquarters:'Prague, Czech Republic - FTMO s.r.o.',
+  platforms:'MetaTrader 4 (MT4), MetaTrader 5 (MT5), cTrader, DXtrade',
+  instruments:'Forex (44 pairs), Indices (14), Commodities (Metals/Oil), Crypto CFDs, Stocks - 200+ instruments',
+  leverage:'1:100 Standard | 1:30 Swing | 1:500 Aggressive (higher risk)',
+  minTradingDays:'4 minimum per phase (both 1-Step and 2-Step)',
+  scaling:'10% net profit over 4 months (min 2 profitable) = +25% balance increase. Split rises from 80% to 90%. Up to $2M.',
+  pros:[
+    'Run by FTMO, founded 2015',
+    '90% payout ratio',
+    'No activation fee',
+    'News trading allowed, no intraday trailing',
+  ],
+  cons:[
+    'Monthly fee, not one time',
+    'Consistency rule: 40% Growth, 50% Pro',
+    'Payout caps per request',
+    'New futures program',
+  ],
+  trustScore:80,
+  trustItems:[
+    '✅ Run by FTMO, founded 2015',
+    '⚠️ Futures program is new',
+    '⚠️ Trustpilot rating shown is for FTMO overall',
+  ],
+  challenges:[
+    {size:'$50K', plan:'Growth', fee:'$119/mo', sale:'$119/mo', target:'$3,000', daily:'$1,000', maxDD:'$2,000', split:'90%', payout:'Capped per request', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Growth', fee:'$169/mo', sale:'$169/mo', target:'$6,000', daily:'$2,000', maxDD:'$3,000', split:'90%', payout:'Capped per request', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Growth', fee:'$229/mo', sale:'$229/mo', target:'$9,000', daily:'$3,000', maxDD:'$4,500', split:'90%', payout:'Capped per request', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Pro', fee:'$139/mo', sale:'$112/mo', target:'$3,000', daily:'$1,000', maxDD:'$3,000', split:'90%', payout:'Capped per request', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Pro', fee:'$199/mo', sale:'$170/mo', target:'$6,000', daily:'$1,500', maxDD:'$4,500', split:'90%', payout:'Capped per request', popular:true, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Pro', fee:'$269/mo', sale:'$243/mo', target:'$9,000', daily:'$2,000', maxDD:'$6,000', split:'90%', payout:'Capped per request', popular:false, scalping:null,news:null,weekend:null},
+  ],
+  rules:[
+    {rule:'Current Offer',detail:'Use code NY27 on Pro plans.',type:'allowed'},
+    {rule:'Growth',detail:'40% consistency rule. Daily loss limit is soft and applies to sim funded only.',type:'requirement'},
+    {rule:'Pro',detail:'50% consistency rule, hard daily loss limit, higher payout caps.',type:'requirement'},
   ]
 },
   {id:'blue-guardian',
@@ -8366,7 +8439,7 @@ function hxFinderRender(){
   var sizes=['5k','10k','25k','50k','100k','200k'], types=['1-Step','2-Step','Instant'];
   var rows=(PF_DATA[_hxF.size]||[]).filter(function(r){return r.cat===_hxF.type && !r.alt;}).map(function(r){return {r:r,f:hxFirmForPF(r.name)};})
     .filter(function(x){return x.f && (!_hxF.trusted || (x.f.trustScore||0)>=70);})
-    .sort(function(a,b){return a.r.disc-b.r.disc;})
+    .sort(function(a,b){return pfV(a.r)-pfV(b.r);})
     .filter(function(x,i,arr){return arr.findIndex(function(y){return y.f.id===x.f.id;})===i;}).slice(0,6);
   var chips=function(list,cur,key,lab){return list.map(function(o){return '<button class="hx-chip '+(o===cur?'on':'')+'" onclick="hxFSet(\''+key+'\',\''+o+'\')">'+(lab?lab(o):o)+'</button>';}).join('');};
   el.innerHTML =
@@ -8378,7 +8451,7 @@ function hxFinderRender(){
          +'<div class="hx-lg" style="width:42px;height:42px"><span style="background:'+(f.color||'#555')+';border-radius:12px;font-size:14px">'+f.name.replace(/^The\s+/,'').split(/\s+/).map(function(w){return w[0];}).join('').slice(0,2).toUpperCase()+'</span><img src="'+r.logo+'" alt="" style="opacity:0;border-radius:12px" onload="if(this.naturalWidth>=20)this.style.opacity=1" onerror="this.style.display=\'none\'"></div>'
          +'<div class="hx-gr"><div class="hx-fn">'+f.name+(f.tpWarn?' <span class="tp-warn" title="Trustpilot is withholding this firm\'s rating">⚠</span>':'')+(off?'<span class="hx-off">'+off+'% off</span>':'')+'</div>'
          +'<div class="hx-fm">'+r.plan+' · trust '+f.trustScore+'/100 · '+f.rating+'★</div></div>'
-         +'<div class="hx-pr"><b class="'+(i===0?'hx-gt':'')+'">$'+fhPx(r.disc)+'</b>'+(off?'<s>$'+fhPx(r.base)+'</s>':'')+'</div>'
+         +'<div class="hx-pr"><b class="'+(i===0?'hx-gt':'')+'">'+(r.cur||'$')+fhPx(r.disc)+'</b>'+(off?'<s>'+(r.cur||'$')+fhPx(r.base)+'</s>':'')+'</div>'
          +'<div class="hx-acts">'+(code?'<button class="fc2-code" title="Click to copy code" onclick="fcCopy(\''+sc+'\',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">'+code+'</span><span class="fc2-cl">Copy</span></button>':'')+(f.affiliateCode?'<span style="font-size:11px;color:var(--gold)">+ affiliate '+f.affiliateCode+'</span>':'')+'<button class="hx-btn g s" onclick="visitFirm(\''+f.id+'\')">Visit →</button></div></div>';
       }).join('') : '<div style="padding:26px;text-align:center;color:var(--muted)">No '+_hxF.type+' price on file for '+_hxF.size.toUpperCase()+(_hxF.trusted?' among trusted firms':'')+'. Try another size or type.</div>')+'</div>'
    +'<div class="hx-more"><span>Prices are the challenge fee after the firm\'s code. Plan names differ between firms, so check the rules before you buy.</span><a onclick="nav(\'pricefinder\')">Full Price Finder →</a></div>';
@@ -8611,8 +8684,8 @@ function renderCompareTable() {
     const ps = firms.map(f=>cmpPrice(f,z,type));
     if (!ps.some(Boolean)) return;
     anyPrice = true;
-    const b = best(ps.map(p=>p?p.disc:null), false);
-    body += `<tr><td>${z.toUpperCase()}</td>${ps.map((p,i)=>p?`<td class="v ${b[i]?'b':''}">$${fhPx(p.disc)}${p.base>p.disc?`<s>$${fhPx(p.base)}</s>`:''}<small>${p.plan}</small></td>`:'<td class="v na"> - </td>').join('')}</tr>`;
+    const b = best(ps.map(p=>p?pfV(p):null), false);
+    body += `<tr><td>${z.toUpperCase()}</td>${ps.map((p,i)=>p?`<td class="v ${b[i]?'b':''}">${p.cur||'$'}${fhPx(p.disc)}${p.base>p.disc?`<s>${p.cur||'$'}${fhPx(p.base)}</s>`:''}<small>${p.plan}</small></td>`:'<td class="v na"> - </td>').join('')}</tr>`;
   });
   if (!anyPrice) body += `<tr><td colspan="${firms.length+1}" style="text-align:center;color:var(--muted)">No ${type} prices on file for these firms. Try another plan type.</td></tr>`;
 
@@ -10281,6 +10354,7 @@ function closeEduArticle(){
 
 const KNOWN_FIRMS = [
   {id:'ftmo',name:'FTMO',emoji:'🏆'},
+  {id:'ftmo-futures',name:'FTMO Futures',emoji:'🏆'},
   {id:'fundednext',name:'FundedNext',emoji:'⭐'},
   {id:'fundednext-futures',name:'FundedNext Futures',emoji:'📈'},
   {id:'funding-pips',name:'FundingPips',emoji:'🚀'},
@@ -11227,8 +11301,28 @@ const FIRM_EXTRA = {
     {rule:'Christmas Offer: 23% OFF (HUNT)',detail:'Use code HUNT at checkout for a flat 23% OFF. Offers can change, so confirm it is still active at checkout.',type:'allowed'},
   ]
  },
+ 'ftmo-futures':{
+  about:`FTMO Futures is FTMO's futures program, with Growth and Pro evaluations in $50K, $100K and $150K sizes, billed monthly.
+
+🎯 CURRENT OFFER: Code NY27 gives 20% OFF Pro $50K, 15% OFF Pro $100K and 10% OFF Pro $150K. Growth is not discounted. Prices checked 29 Dec 2026.`,
+  headquarters:'Prague, Czech Republic',
+  platforms:'See firm terms',
+  instruments:'CME futures',
+  leverage:'Contract limits by account size',
+  minTradingDays:'See firm terms',
+  scaling:'See firm terms',
+  pros:['Run by FTMO, founded 2015','90% payout ratio','No activation fee','News trading allowed, no intraday trailing'],
+  cons:['Monthly fee, not one time','Consistency rule: 40% Growth, 50% Pro','Payout caps per request','New futures program'],
+  rules:[
+    {rule:'Code',detail:'Use NY27 on Pro plans.',type:'allowed'},
+    {rule:'Drawdown',detail:'End of day, set in dollars by account size.',type:'drawdown'},
+    {rule:'Consistency',detail:'40% on Growth, 50% on Pro.',type:'target'}
+  ]
+ },
  'ftmo':{
-  about:`FTMO was founded in 2015 in Prague, Czech Republic by Otakar Suffner - making it the original and longest-running major prop firm in the world. They invented the two-step evaluation model that the entire industry now copies. With $500M+ paid out to 3.5M+ customers in 140+ countries and a 4.8-star Trustpilot rating from 60,000+ reviews, no other firm comes close to their track record. In 2025 they launched their brand-new 1-Step FTMO Challenge - proving they still innovate after a decade. Their Premium Programme and Quantlane acquisition offer elite scaling tools for top traders. FTMO offers a completely free trial with the same conditions as the paid challenge, making it risk-free to test your strategy before committing. The challenge fee is 100% refunded with your first payout - so if you pass, the evaluation effectively costs nothing. Supported in 20 languages with a 300+ team and 24/7 customer support via live chat, email, and WhatsApp.`,
+  about:`FTMO was founded in 2015 in Prague. It offers 1-Step and 2-Step Challenges, a new Instant account and a futures program. The firm states 4.5M+ customers and $650M+ paid in rewards. CFD fees are charged in euros.
+
+🎯 CURRENT OFFER: The $100K 2-Step is €439 instead of €540, and the $100K 1-Step is €399 instead of €499. No code needed. Prices checked 29 Dec 2026.`,
   headquarters:'Prague, Czech Republic - Founded 2015, CEO: Otakar Suffner',
   platforms:'MetaTrader 4, MetaTrader 5, cTrader, DXtrade',
   instruments:'Forex, Indices, Commodities, Metals (Gold/Silver), Cryptocurrencies, Stocks/Equity CFDs',
@@ -11237,7 +11331,7 @@ const FIRM_EXTRA = {
   scaling:'Scaling Plan: +25% balance every 4 months (10% profit + 2 payouts required) → up to $2,000,000',
   pros:[
     'Industry gold standard since 2015 - the original 2-step evaluation',
-    '\$500M+ in verified payouts to 3.5M+ customers worldwide',
+    '$650M+ paid to 4.5M+ customers (firm figures)',
     '4.8★ Trustpilot - 60,000+ reviews',
     '100% challenge fee refunded with first payout - effectively free',
     'Free Trial available - test with identical conditions before paying',
@@ -11248,7 +11342,7 @@ const FIRM_EXTRA = {
     'Deloitte Technology Fast 50 award winner',
   ],
   cons:[
-    'Higher fees than newer competitors (€155-€1080)',
+    'Higher fees than newer competitors (challenges €89 to €1,080, charged in euros)',
     'Standard funded account: no news trading 2 min before/after, no weekend holds',
     'Swing account: reduced leverage 1:30 (vs 1:100 Standard)',
     'First payout minimum 14 calendar days after first trade',
@@ -11264,6 +11358,7 @@ const FIRM_EXTRA = {
     {rule:'1-Step Challenge (NEW 2025)',detail:'Single phase. 10% profit target. 3% daily loss. 10% max loss. 90% profit split on funded account. Best Day Rule applies.',type:'requirement'},
     {rule:'Best Day Rule (1-Step only)',detail:'Your single most profitable day cannot exceed 50% of total positive days profit. Not a hard breach - must continue trading until resolved.',type:'warning'},
     {rule:'Challenge Fee Refund',detail:'100% of the challenge fee is refunded with your FIRST payout from the funded account. Effectively free if you pass.',type:'allowed'},
+    {rule:'Instant Account',detail:'No target. 3% daily loss. 10% max loss. 30% consistency rule. 90% split. Fee not refundable.',type:'warning'},
     {rule:'Free Trial',detail:'Unlimited free trials available - same trading conditions as paid challenge. Practice as many times as needed before paying.',type:'allowed'},
     {rule:'News Trading - Evaluation',detail:'Fully unrestricted during Challenge and Verification phases for ALL account types including Standard.',type:'allowed'},
     {rule:'News Trading - Standard Funded',detail:'Cannot open OR close trades within 2 minutes before or after specified high-impact news (NFP, CPI, FOMC, ECB etc). Holding an existing position through news is allowed if opened 2+ min before.',type:'warning'},
@@ -12665,7 +12760,7 @@ function qzRank(a){
     return {f:f, pr:pr, hasModel:qzHasModel(f,a.model,pr), inPF:qzInPF(f)};
   });
   // price percentile among firms that have a listed price
-  const priced = cands.filter(c=>c.pr).sort((x,y)=>x.pr.r.disc-y.pr.r.disc);
+  const priced = cands.filter(c=>c.pr).sort((x,y)=>pfV(x.pr.r)-pfV(y.pr.r));
   priced.forEach((c,i)=>{ c.pricePct = priced.length>1 ? 100*(1-i/(priced.length-1)) : 100; });
   const W = {model:2, prio:3, price:{low:3,mid:1.5,high:0.5}[a.price]||1.5, trust:{strict:2.5,balanced:1.5,open:0.5}[a.trust]||1.5};
   if(a.experience==='beginner') W.trust*=1.4;
@@ -12768,7 +12863,7 @@ function qzCard(c, a, i) {
   const sc=code.replace(/'/g,"\\'");
   const off = c.pr && c.pr.r.disc<c.pr.r.base;
   const priceBlock = c.pr
-    ? `<div class="qz-price"><div><div class="qz-pl">${c.pr.size.toUpperCase()} ${c.pr.type}, after code</div><div class="qz-pv">$${fhPx(c.pr.r.disc)}${off?` <s>$${fhPx(c.pr.r.base)}</s>`:''}</div></div>${code&&off?`<button class="fc2-code" title="Copy code" onclick="fcCopy('${sc}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${code}</span><span class="fc2-cl">Copy</span></button>`:''}</div>`+(f.affiliateCode?`<div style="font-size:11px;color:var(--gold)">Also enter affiliate code <b>${f.affiliateCode}</b> at checkout</div>`:'')
+    ? `<div class="qz-price"><div><div class="qz-pl">${c.pr.size.toUpperCase()} ${c.pr.type}, after code</div><div class="qz-pv">${c.pr.r.cur||'$'}${fhPx(c.pr.r.disc)}${off?` <s>${c.pr.r.cur||'$'}${fhPx(c.pr.r.base)}</s>`:''}</div></div>${code&&off?`<button class="fc2-code" title="Copy code" onclick="fcCopy('${sc}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${code}</span><span class="fc2-cl">Copy</span></button>`:''}</div>`+(f.affiliateCode?`<div style="font-size:11px;color:var(--gold)">Also enter affiliate code <b>${f.affiliateCode}</b> at checkout</div>`:'')
     : `<div class="qz-price"><div><div class="qz-pl">Price</div><div class="qz-pv qz-np">See firm site</div></div></div>`;
   const logo = `<span class="qz-lg"><span class="qz-mono" style="background:${f.color||'#555'}">${cmpInit(f)}</span><img src="${f.logo}" alt="" style="opacity:0" onload="if(this.naturalWidth>=20)this.style.opacity=1" onerror="this.style.display='none'"></span>`;
   const mc = c.score>=80?'var(--green)':c.score>=65?'var(--gold)':'var(--muted)';
@@ -16710,7 +16805,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <option>FTMO</option><option>FundedNext</option><option>FundedNext Futures</option><option>FundingPips</option>
         <option>E8 Markets</option><option>FXIFY</option><option>Topstep</option>
         <option>Apex Trader Funding</option><option>The5ers</option><option>Alpha Capital Group</option>
-        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>FXIFY Futures (Futureify)</option><option>AquaFunded Futures</option><option>Top One Futures</option><option>MyFundedFutures</option>
+        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>FXIFY Futures (Futureify)</option><option>AquaFunded Futures</option><option>Top One Futures</option><option>FTMO Futures</option><option>MyFundedFutures</option>
         <option>Lark Funding</option><option>FundedFirm</option>
         <option>The Funded Room</option><option>Funded Friday</option><option>Top One Trader</option>
         <option>AquaFunded</option><option>Finotive Funding</option><option>Pipstone Capital</option>
