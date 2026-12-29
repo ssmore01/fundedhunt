@@ -1908,14 +1908,14 @@ function pfAct(f, r){
   var code = r.code ? '<button type="button" data-code="'+pfEsc(r.code)+'" title="Copy code">'+pfEsc(r.code)+'</button>' : (pfOff(r) ? '<span class="pfx-auto">No code needed</span>' : '');
   return '<div class="pfx-act"><a href="'+pfEsc(r.url)+'" target="_blank" rel="noopener"'+pfAttr(f,r)+'>Buy</a>'+code+'</div>';
 }
-function pfGroups(type){
+function pfGroups(type, withAlt){
   var g={};
   (PF_DATA[pfCurrent]||[]).filter(function(r){ return r.cat===type; }).forEach(function(r){ (g[r.name]=g[r.name]||[]).push(r); });
   return Object.keys(g).map(function(n){
     var rows=g[n].sort(function(a,b){ return (!!a.alt)-(!!b.alt) || a.disc-b.disc; });
     var f=pfFirm(n);
     return {name:n, f:f, rows:rows, r:rows[0], t:(f&&f.trustScore)||0};
-  }).filter(function(x){ return !x.r.alt; }).sort(function(a,b){ return a.r.disc-b.r.disc; });
+  }).filter(function(x){ return withAlt || !x.r.alt; }).sort(function(a,b){ return a.r.disc-b.r.disc; });
 }
 
 function pfRender() {
@@ -1936,8 +1936,9 @@ function pfRender() {
   }).join('');
 
   var q=document.getElementById('pfx-q').value.trim().toLowerCase(), safe=document.getElementById('pfx-safe').checked;
-  var list=all.filter(function(x){ return (x.f?x.f.name:x.name).toLowerCase().indexOf(q)>-1 && (!safe || x.t>=70); });
+  var list=pfGroups(pfType,true).filter(function(x){ return (x.f?x.f.name:x.name).toLowerCase().indexOf(q)>-1 && (!safe || x.t>=70); });
   list.sort(function(a,b){
+    if(!a.r.alt!==!b.r.alt) return a.r.alt?1:-1;
     if(pfSort==='high') return b.r.disc-a.r.disc;
     if(pfSort==='trust') return b.t-a.t || a.r.disc-b.r.disc;
     if(pfSort==='off') return pfOff(b.r)-pfOff(a.r) || a.r.disc-b.r.disc;
@@ -1946,7 +1947,7 @@ function pfRender() {
   box.innerHTML = list.map(function(x,i){
     var r=x.r, rl=pfRules(x.f,r)||{}, o=pfOpen.has(x.name), more=x.rows.length-1;
     var specs=[['Target',rl.target],['Daily loss',rl.daily],['Max loss',rl.maxDD],['Split',rl.split]].map(function(v){ return '<div><i>'+v[0]+'</i>'+pfEsc(v[1]||'See firm')+'</div>'; }).join('');
-    return '<div class="pfx-row"><div class="pfx-rk">'+(i+1)+'</div><div class="pfx-firm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt=""><div><b>'+pfEsc(x.f?x.f.name:x.name)+'</b><span class="p">'+pfEsc(r.plan)+'</span>'+pfTrust(x.f)+'</div></div><div class="pfx-specs">'+specs+'</div><div class="pfx-price">'+(pfOff(r)?'<s>'+pfMoney(r.base)+'</s> <em>'+pfOff(r)+'% OFF</em>':'')+'<b>'+pfMoney(r.disc)+'</b></div>'+pfAct(x.f,r)+
+    return '<div class="pfx-row"><div class="pfx-rk">'+(r.alt?'':i+1)+'</div><div class="pfx-firm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt=""><div><b>'+pfEsc(x.f?x.f.name:x.name)+'</b><span class="p">'+pfEsc(r.plan)+'</span>'+(r.alt?'<span class="p">Different size or fee structure, not ranked</span>':'')+pfTrust(x.f)+'</div></div><div class="pfx-specs">'+specs+'</div><div class="pfx-price">'+(pfOff(r)?'<s>'+pfMoney(r.base)+'</s> <em>'+pfOff(r)+'% OFF</em>':'')+'<b>'+pfMoney(r.disc)+'</b></div>'+pfAct(x.f,r)+
       (more?'<button type="button" class="pfx-more" data-more="'+pfEsc(x.name)+'" aria-expanded="'+o+'">'+(o?'Hide plans':'+'+more+' more plan'+(more>1?'s':''))+'</button>':'')+
       (o?'<div class="pfx-sub">'+x.rows.slice(1).map(function(p){ var pr=pfRules(x.f,p); return '<div class="pfx-sl"><span>'+pfEsc(p.plan)+(pr&&pr.maxDD?' · max loss '+pfEsc(pr.maxDD):'')+(p.code?' · code '+pfEsc(p.code):'')+'</span><span><b>'+pfMoney(p.disc)+'</b><a href="'+pfEsc(p.url)+'" target="_blank" rel="noopener"'+pfAttr(x.f,p)+'>Buy</a></span></div>'; }).join('')+'</div>':'')+'</div>';
   }).join('') || '<div class="pfx-empty">No firm matches. Try another size or type, or turn off a filter.</div>';
