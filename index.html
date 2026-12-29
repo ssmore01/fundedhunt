@@ -1344,7 +1344,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
 
 <style>
 #panel-pricefinder{padding:18px 24px 32px}@media(max-width:700px){#panel-pricefinder{padding:12px 12px 28px}}
-.pfx{container-type:inline-size;max-width:1040px}
+.pfx{container-type:inline-size;width:100%}
 .pfx button{font-family:inherit;color:var(--text);cursor:pointer;background:var(--bg2);border:1px solid var(--border);border-radius:10px}
 .pfx button:hover{border-color:var(--gold)}
 .pfx button:focus-visible,.pfx a:focus-visible,.pfx input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -1455,7 +1455,7 @@ const PF_DATA = {
     {cat:'Instant',name:'Instant Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:49,disc:31.85,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
     {cat:'Instant',name:'Funded Trading Plus',plan:'Master (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:59,disc:53,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'1-Step',name:'Top One Trader',plan:'Nova',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:7,disc:7,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:19,disc:19,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:19,disc:19,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:30,disc:15,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:40,disc:32,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:39,disc:27.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
@@ -1468,7 +1468,7 @@ const PF_DATA = {
     {cat:'1-Step',name:'Lark Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:60,disc:60,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
     {cat:'1-Step',name:'Finotive Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=finotivefunding.com&sz=128',base:50,disc:37.5,code:'FUNDEDHUNT',url:'https://finotivefunding.com/FUNDEDHUNT'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:19,disc:11.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
-    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:22,disc:22,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:22,disc:22,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:29,disc:20.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'FundedFirm',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:29,disc:17.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:39,disc:30.03,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1479,8 +1479,8 @@ const PF_DATA = {
     {cat:'2-Step',name:'Instant Funding',plan:'Two-Phase',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:29,disc:18.85,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
     {cat:'2-Step',name:'Alpha Capital',plan:'Alpha Pro 10%',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:50,disc:40,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:55,disc:50,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
-    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersinperium.com&sz=128',base:59,disc:53.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
-    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:15,disc:15,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:59,disc:53.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
+    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:15,disc:15,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:60,disc:60,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
     {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:99,disc:69.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
@@ -1542,22 +1542,21 @@ const PF_DATA = {
     {cat:'Instant',name:'FundingPips',plan:'Zero (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:88,disc:67.76,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'Instant',name:'Pipstone Capital',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:89,disc:53.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'Instant',name:'Instant Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:89,disc:57.85,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
-    {cat:'Instant',name:'Calvoro Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:149,disc:97,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'Instant',name:'Funded Trading Plus',plan:'Master (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:119,disc:107,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
-    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:37,disc:37,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:37,disc:37,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'FundedFirm',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:59,disc:35.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:60,disc:48,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:79,disc:55.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:55,disc:27.5,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:49,disc:29.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:111,disc:85.47,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
-    {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersinperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
+    {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:99,disc:59,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'1-Step',name:'FunderPro',plan:'One Phase (1-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:109,disc:98,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'1-Step',name:'Funded Trading Plus',plan:'Prestige Lite',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:59,disc:53,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'1-Step',name:'Lark Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:200,disc:200,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
     {cat:'2-Step',name:'FundedFirm',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:49,disc:29.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
-    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:44,disc:44,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:44,disc:44,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:72,disc:55.44,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:64,disc:49.28,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:55,disc:42.35,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1566,12 +1565,11 @@ const PF_DATA = {
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:39,disc:23.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'Alpha Capital',plan:'Alpha Pro 10%',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:95,disc:76,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:89,disc:80,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
-    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersinperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
+    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:69,disc:41,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:89,disc:58,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'2-Step',name:'FundedElite',plan:'Lite 2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedelite.com&sz=128',base:39,disc:25.35,code:'',auto:true,url:'https://app.fundedelite.com?aff=AFF8975253'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:89,disc:89,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
-    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:29,disc:29,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:29,disc:29,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:105,disc:105,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
     {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:179,disc:125.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
@@ -1631,23 +1629,21 @@ const PF_DATA = {
     {cat:'Instant',name:'FundingPips',plan:'Zero (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:188,disc:144.76,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'Instant',name:'Pipstone Capital',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:189,disc:113.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'Instant',name:'Instant Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:199,disc:129.35,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
-    {cat:'Instant',name:'Calvoro Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:249,disc:162,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'Instant',name:'Funded Trading Plus',plan:'Master (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:249,disc:224,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
-    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:68,disc:68,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:68,disc:68,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'FundedFirm',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:119,disc:71.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:130,disc:104,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:120,disc:60,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:139,disc:97.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:99,disc:59.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'For Traders',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:179,disc:152.15,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
-    {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersinperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
+    {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:255,disc:196.35,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'AquaFunded',plan:'1-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:165,disc:107.25,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'1-Step',name:'FunderPro',plan:'One Phase (1-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:219,disc:197,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:219,disc:131,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'1-Step',name:'Calvoro Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:249,disc:162,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'2-Step',name:'FundedFirm',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:99,disc:59.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
-    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:88,disc:88,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:88,disc:88,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:79,disc:47.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:195,disc:150.15,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:175,disc:134.75,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1658,10 +1654,9 @@ const PF_DATA = {
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:99,disc:64.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:179,disc:161,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:149,disc:89,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:149,disc:97,code:'BOGO35',url:'https://calvorofunding.com'},
-    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersinperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
+    {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:249,disc:249,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
-    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:88,disc:88,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:88,disc:88,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:149,disc:126.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:99,disc:64.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:175,disc:175,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
@@ -1721,11 +1716,10 @@ const PF_DATA = {
     {cat:'Instant',name:'FundingPips',plan:'Zero (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:244,disc:187.88,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'Instant',name:'Pipstone Capital',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:349,disc:209.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'Instant',name:'Instant Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:349,disc:226.85,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
-    {cat:'Instant',name:'Calvoro Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:379,disc:246,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'Instant',name:'Funded Trading Plus',plan:'Master (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:449,disc:404,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'Instant',name:'AquaFunded',plan:'Instant Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:862,disc:560.3,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'1-Step',name:'The Funded Room',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:149,disc:149,code:'',url:'https://thefundedroom.com/dashboard'},
-    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:170,disc:170,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:170,disc:170,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:179,disc:107.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:230,disc:184,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:217,disc:108.5,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1735,10 +1729,9 @@ const PF_DATA = {
     {cat:'1-Step',name:'AquaFunded',plan:'1-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:270,disc:175.5,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:359,disc:215,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'1-Step',name:'FunderPro',plan:'One Phase (1-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:349,disc:314,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
-    {cat:'1-Step',name:'Calvoro Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:369,disc:240,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'1-Step',name:'Funded Trading Plus',plan:'Experienced (1-Step)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:289,disc:260,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'2-Step',name:'The Funded Room',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:99,disc:99,code:'',url:'https://thefundedroom.com/dashboard'},
-    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:220,disc:220,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:220,disc:220,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:149,disc:89.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Goat',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:220,disc:110,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:349,disc:268.73,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1748,9 +1741,8 @@ const PF_DATA = {
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:179,disc:116.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:299,disc:269,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:249,disc:149,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:229,disc:149,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:345,disc:345,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
-    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:129,disc:129,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:129,disc:129,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:235,disc:199.75,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:175,disc:113.75,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:280,disc:280,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
@@ -1806,10 +1798,9 @@ const PF_DATA = {
     {cat:'Instant',name:'FundingPips',plan:'Zero (Instant)',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:444,disc:341.88,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'Instant',name:'Pipstone Capital',plan:'Instant',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:599,disc:359.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'Instant',name:'Instant Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:549,disc:356.85,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
-    {cat:'Instant',name:'Calvoro Funding',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:599,disc:389,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'Instant',name:'AquaFunded',plan:'Instant Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:1400,disc:910,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'1-Step',name:'The Funded Room',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:249,disc:249,code:'',url:'https://thefundedroom.com/dashboard'},
-    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:380,disc:380,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:380,disc:380,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:299,disc:179.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:430,disc:344,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:401,disc:200.5,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1821,18 +1812,16 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:466,disc:358.82,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'For Traders',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:469,disc:398.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'1-Step',name:'AquaFunded',plan:'1-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:499,disc:324.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
-    {cat:'1-Step',name:'Calvoro Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:549,disc:357,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:549,disc:329,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'1-Step',name:'Funded Trading Plus',plan:'Experienced (1-Step)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:499,disc:449,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'2-Step',name:'The Funded Room',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:149,disc:149,code:'',url:'https://thefundedroom.com/dashboard'},
-    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:440,disc:440,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:440,disc:440,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:269,disc:161.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:349,disc:244.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Goat',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:284,disc:142,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:299,disc:194.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
-    {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:369,disc:240,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:540,disc:540,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
-    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=mavenfunding.com&sz=128',base:299,disc:299,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
+    {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:299,disc:299,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:349,disc:296.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:299,disc:194.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:370,disc:370,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
@@ -1873,7 +1862,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Goat',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:549,disc:274.5,code:'XMAS50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:649,disc:454.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:562,disc:365.3,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
-    {cat:'2-Step',name:'Calvoro Funding',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=calvorofunding.com&sz=128',base:649,disc:422,code:'BOGO35',url:'https://calvorofunding.com'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:849,disc:509,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:1080,disc:1080,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:540,disc:351,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
@@ -2132,7 +2120,7 @@ setTimeout(pfRender, 500);
               <option>FunderPro</option><option>FundedElite</option><option>Blueberry Funded</option>
               <option>GOAT Funded Trader</option><option>Funded Trading Plus</option>
               <option>City Traders Imperium</option><option>TX3 Funding</option>
-              <option>FundedFirm</option><option>Calvoro Funding</option><option>Maven Trading</option>
+              <option>FundedFirm</option><option>Maven Trading</option>
               <option>The Funded Room</option><option>For Traders</option><option>Legion Funding</option>
               <option>Other</option>
             </select>
@@ -2850,7 +2838,7 @@ setTimeout(pfRender, 500);
         <div class="ls"><h2>1. Material Connection Disclosure</h2><p>Funded Hunt has material financial connections with certain prop firms featured on this Platform. We may receive compensation when you click an affiliate link or use a discount code and subsequently make a purchase. This is a "material connection" as defined by the US FTC under 16 CFR Part 255, and an "advertisement" under the ASCI Code (India). This disclosure is made prominently and in good faith in compliance with global affiliate disclosure requirements.</p></div>
         <div class="ls"><h2>2. How We Earn - Revenue Model</h2><p>Revenue is earned through: (a) referral commissions paid by a prop firm when a user purchases after clicking our affiliate link; (b) discount code tracking - when a user applies a Funded Hunt code at checkout; (c) potential future sponsored/promoted placement, which will always be clearly labelled. Funded Hunt does not currently charge users any fee. The Platform is free to use.</p></div>
         <div class="ls"><h2>3. Affiliate Code Independence</h2><p>All affiliate relationships, tracking links, and discount codes used on Funded Hunt are <strong>independently obtained directly from each prop firm's own affiliate or partnership programme</strong>. We confirm that: (a) we do not sub-source, resell, or redistribute affiliate codes belonging to any third-party comparison platform, aggregator, or intermediary; (b) we do not use another platform's unique tracking identifiers or branded affiliate codes; (c) each discount code displayed is either independently negotiated with the respective prop firm, or obtained through that firm's publicly available affiliate programme.</p></div>
-        <div class="ls"><h2>4. Firms We May Have Affiliate Relationships With</h2><p>We may have current or future affiliate relationships with any or all prop firms listed on this Platform: FTMO, FundingPips, The5ers, FXIFY, E8 Markets, Alpha Capital Group, FunderPro, FundedElite, Blueberry Funded, GOAT Funded Trader, Topstep, Apex Trader Funding, Funded Trading Plus, City Traders Imperium, TX3 Funding, FundedFirm, Calvoro Funding, Maven Trading, The Funded Room, For Traders, Legion Funding, FundedNext, and others added in future. The word "may" is used because affiliate agreements are subject to change.</p></div>
+        <div class="ls"><h2>4. Firms We May Have Affiliate Relationships With</h2><p>We may have current or future affiliate relationships with any or all prop firms listed on this Platform: FTMO, FundingPips, The5ers, FXIFY, E8 Markets, Alpha Capital Group, FunderPro, FundedElite, Blueberry Funded, GOAT Funded Trader, Topstep, Apex Trader Funding, Funded Trading Plus, City Traders Imperium, TX3 Funding, FundedFirm, Maven Trading, The Funded Room, For Traders, Legion Funding, FundedNext, and others added in future. The word "may" is used because affiliate agreements are subject to change.</p></div>
         <div class="ls"><h2>5. What Affiliate Relationships Do &amp; Do NOT Affect</h2>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
           <div style="background:rgba(72,199,142,.08);border:1px solid rgba(72,199,142,.25);border-radius:8px;padding:14px;"><div style="color:var(--green);font-weight:700;font-size:12px;margin-bottom:8px;">✅ MAY BE INFLUENCED</div><ul style="font-size:12px;color:var(--muted);margin:0;padding-left:16px;line-height:1.8;"><li>Which firms are featured</li><li>Listing order in "All Firms"</li><li>Promotional prominence</li><li>Sponsored placement labels</li></ul></div>
@@ -3340,7 +3328,6 @@ setTimeout(pfRender, 500);
         <option value="apex-trader">Apex Trader Funding</option>
         <option value="tx3-funding">TX3 Funding</option>
         <option value="funded-firm">FundedFirm</option>
-        <option value="calvoro-funding">Calvoro Funding</option>
         <option value="maven-trading">Maven Trading</option>
         <option value="the-funded-room">The Funded Room</option>
         <option value="for-traders">For Traders</option>
@@ -9883,7 +9870,6 @@ const KNOWN_FIRMS = [
   {id:'apex-trader',name:'Apex Trader Funding',emoji:'🔝'},
   {id:'tx3-funding',name:'TX3 Funding',emoji:'🌐'},
   {id:'funded-firm',name:'FundedFirm',emoji:'🏦'},
-  {id:'calvoro-funding',name:'Calvoro Funding',emoji:'🔷'},
   {id:'maven-trading',name:'Maven Trading',emoji:'🟢'},
   {id:'the-funded-room',name:'The Funded Room',emoji:'🏠'},
   {id:'for-traders',name:'For Traders',emoji:'⚡'},
@@ -11283,50 +11269,6 @@ const FIRM_EXTRA = {
     {rule:'No minimum trading days on 1-Step, 3-Step, Instant, Mini',type:'allowed'},
     {rule:'Trailing drawdown on 1-Step resets based on highest equity reached - risk increases as you profit',type:'drawdown'},
     {rule:'Daily drawdown measured on balance or equity - whichever is highest at end of day (EOD)',type:'drawdown'},
-  ]
- },
- 'calvoro-funding':{
-  about:`Calvoro Funding is a proprietary trading firm offering up to $400,000 in simulated trading capital. The firm stands out with an industry-leading 12% max drawdown (most firms cap at 8-10%), no consistency rule, and a built-in free reset with every challenge. Their payout guarantee is among the boldest in the space: if your withdrawal is not processed within 24 hours, Calvoro pays you an extra $1,000. On-demand payouts with no minimum period, 90% profit split, zero commissions and swaps, and full allowance for news trading and weekend holding make it attractive for active traders. The firm runs on MT5 with 1:30 leverage.`,
-  headquarters:'Jurisdiction not publicly disclosed',
-  platforms:'MetaTrader 5 (MT5)',
-  instruments:'Forex, Indices, Commodities, Metals',
-  leverage:'1:30',
-  minTradingDays:'No minimum stated',
-  scaling:'Not publicly available',
-  pros:[
-    '12% max drawdown - most generous in the industry for standard plans',
-    'No consistency rule - trade any pattern freely',
-    'Free reset included - one free retry per challenge',
-    '24hr payout guarantee - firm pays $1,000 extra if delayed',
-    'On-demand payouts - no waiting period or minimum days',
-    '90% profit split available',
-    'Zero commissions and zero swaps',
-    'News trading and weekend holding both allowed',
-    'BOGO + 35% OFF promo (code: BOGO35)',
-    'Up to $400,000 in funding',
-  ],
-  cons:[
-    'Newer firm - limited public track record',
-    '1:30 leverage only - well below industry standard of 1:100',
-    'Company registration and jurisdiction not publicly disclosed',
-    'MT5 only - no alternative platform options',
-    'Small community - limited independent third-party reviews',
-    'No audited payout totals published',
-  ],
-  rules:[
-    {rule:'1-Step: 10% profit target | 4% daily drawdown | 12% max drawdown | No time limit',type:'target'},
-    {rule:'2-Step: 8%+5% targets | 4% daily | 12% max drawdown | No time limit',type:'target'},
-    {rule:'Instant Funding: No profit target | 4% daily | 12% max drawdown',type:'target'},
-    {rule:'12% max drawdown - static, does not trail',type:'drawdown'},
-    {rule:'No consistency rule - no daily profit caps or pattern requirements',type:'allowed'},
-    {rule:'One free reset included per challenge purchase',type:'allowed'},
-    {rule:'Payouts within 24 hours on demand - $1,000 penalty paid to trader if delayed',type:'payout'},
-    {rule:'90% profit split on funded accounts',type:'payout'},
-    {rule:'Zero commissions and zero swaps on all accounts',type:'allowed'},
-    {rule:'News trading fully allowed',type:'allowed'},
-    {rule:'Weekend holding fully allowed',type:'allowed'},
-    {rule:'Scalping and automated trading allowed',type:'allowed'},
-    {rule:'Leverage: 1:30 on MT5',type:'rule'},
   ]
  },
  'funded-firm':{
@@ -16351,7 +16293,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <option>E8 Markets</option><option>FXIFY</option><option>Topstep</option>
         <option>Apex Trader Funding</option><option>The5ers</option><option>Alpha Capital Group</option>
         <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>MyFundedFutures</option>
-        <option>Lark Funding</option><option>FundedFirm</option><option>Calvoro Funding</option>
+        <option>Lark Funding</option><option>FundedFirm</option>
         <option>The Funded Room</option><option>Funded Friday</option><option>Top One Trader</option>
         <option>AquaFunded</option><option>Finotive Funding</option><option>Pipstone Capital</option>
         <option>Other</option>
