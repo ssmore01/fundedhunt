@@ -1252,7 +1252,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
         {n:'Blueberry Funded',dom:'blueberryfunded.com',c:'#3B82F6',m:'BB',type:'pct',pre:'UP TO',big:'60',u:'% OFF',desc:'CFD: 35% off + BOGO Prime, 40% off Instant Lite, 30% off Flex · Futures: 60% off',codes:[['Prime · 35% + BOGO','SANTA'],['Instant Lite · 40%','XMAS'],['Flex 1 Step · 30%','FLEX30'],['Futures · 60%','FUTURES60']],url:'https://affiliates.blueberryfunded.com/Tracking/click/?affid=8991&campaign=9864&product_id=1&t_type=HomePage&t_lang=EN',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'FundedNext',dom:'fundednext.com',c:'#14B8A6',m:'FN',type:'pct',pre:'UP TO',big:'50',u:'% OFF',desc:'7% off CFD and up to 50% off Futures accounts with code HUNT',codes:[['','HUNT']],url:'https://fundednext.com/?fpr=HUNT',ap:'CFD & Futures',kind:'Percentage off',
           rows:[['CFD Accounts',[['$6K 2-Step Stellar','41%'],['$6K 1-Step Stellar','31%'],['$5K Stellar Lite','9%'],['All Stellar Instant','30%'],['All other CFD','7%']]],['Futures Accounts',[['Futures Flex','50%'],['All other Futures','10%']]]],},
-        {n:'FXIFY',dom:'fxify.com',c:'#F97316',m:'FX',type:'pct',pre:'FLAT',big:'30',u:'% OFF',desc:'MERRY30 flat 30% off all accounts plus 90% profit split · Also enter affiliate code HUNT separately',codes:[['Flat 30%','MERRY30']],url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774',ap:'All accounts',kind:'Percentage off'},
+        {n:'FXIFY',dom:'fxify.com',c:'#F97316',m:'FX',type:'pct',pre:'UP TO',big:'40',u:'% OFF',desc:'Enter BOTH codes. CFD: 27% off + free add-ons · Futures: 35% off, 40% on first challenge',codes:[['Affiliate code (enter too)','HUNT'],['CFD · 27%','NEW27'],['Futures · 35%','DEC35'],['Futures first challenge · 40%','WELCOME40']],url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'Blue Guardian',dom:'blueguardian.com',c:'#1D4ED8',m:'BG',type:'pct',pre:'FLAT',big:'40',u:'% OFF',desc:'40% off CFD and Futures with code HUNT · Buy 4 futures, get the 5th free',codes:[['','HUNT']],url:'https://blueguardian.com/?afmc=HUNT',ap:'CFD and Futures',kind:'Percentage off'},
         {n:'Atlas Funded',dom:'atlasfunded.com',c:'#0EA5E9',m:'AF',type:'pct',pre:'FLAT',big:'50',u:'% OFF',desc:'Flat 50% OFF all challenges',codes:[['','HUNT']],url:'https://app.atlasfunded.com/?afmc=hunt',ap:'All challenge types',kind:'Percentage off'},
         {n:'AquaFunded',dom:'aquafunded.com',c:'#06B6D4',m:'AQ',type:'pct',pre:'FLAT',big:'35',u:'% OFF',desc:'Flat 35% off all challenges',codes:[['','XMAS']],url:'https://www.aquafunded.com/?afmc=6ty',ap:'All challenge types',kind:'Percentage off'},
@@ -1374,7 +1374,7 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
 .pfx-act{display:flex;flex-direction:column;gap:5px}
 .pfx .pfx-act a{background:var(--gold);color:#111;text-decoration:none;text-align:center;border-radius:9px;padding:9px;font-size:13px;font-weight:700}
 .pfx .pfx-act button{background:transparent;border:1px dashed var(--gold);color:var(--gold);font:700 11px monospace;padding:5px}
-.pfx-auto{font-size:10px;color:var(--muted);text-align:center}
+.pfx-act{flex-wrap:wrap}.pfx-auto{font-size:10px;color:var(--muted);text-align:center}
 .pfx .pfx-more{grid-column:2/-1;justify-self:start;background:none;border:0;color:var(--gold);font-size:12px;padding:0}
 .pfx-sub{grid-column:2/-1;border-top:1px solid var(--border);padding-top:6px}
 .pfx-sl{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;padding:5px 0;color:var(--muted)}.pfx-sl b{color:var(--text)}.pfx-sl a{color:var(--gold);font-weight:700;text-decoration:none;margin-left:10px}
@@ -1389,6 +1389,15 @@ document.addEventListener('DOMContentLoaded',function(){scan(document.body);});
 <script>
 const PF_DATA = {
   '5k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:59,disc:43.07,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:59,disc:43.07,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:59,disc:43.07,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:39,disc:28.47,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard ($1K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:69,disc:50.37,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard ($2.5K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:119,disc:86.87,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:229,disc:167.17,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Lite ($2.5K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:19,disc:19,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Lite',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:44,disc:44,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:57,disc:34,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:37,disc:22,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:27,disc:16,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1466,7 +1475,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Top One Trader',plan:'Nova',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:7,disc:7,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:19,disc:19,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:40,disc:32,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:39,disc:27.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'FundedFirm',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:39,disc:23.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'1-Step',name:'Instant Funding',plan:'One-Phase',logo:'https://www.google.com/s2/favicons?domain=instantfunding.io&sz=128',base:39,disc:25.35,code:'HUNT',url:'https://instantfunding.com/?partner=8256'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:29,disc:17.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
@@ -1477,7 +1485,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Finotive Funding',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=finotivefunding.com&sz=128',base:50,disc:37.5,code:'FUNDEDHUNT',url:'https://finotivefunding.com/FUNDEDHUNT'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:19,disc:11.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:22,disc:22,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:29,disc:20.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'FundedFirm',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:29,disc:17.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:39,disc:30.03,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:35,disc:26.95,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1489,9 +1496,20 @@ const PF_DATA = {
     {cat:'2-Step',name:'CTI',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:59,disc:53.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:15,disc:15,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:60,disc:60,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
-    {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:99,disc:69.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
   '10k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:89,disc:64.97,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase ($15K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:119,disc:86.87,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:89,disc:64.97,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic ($15K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:119,disc:86.87,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:89,disc:64.97,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard ($15K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:119,disc:86.87,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:129,disc:94.17,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:59,disc:43.07,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase ($15K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:79,disc:57.67,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:449,disc:327.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Lite',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:89,disc:89,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'Pass Now Pay Later ($5 now, $79 on pass)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:5,disc:5,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:90,disc:45,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:78,disc:39,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:50,disc:25,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1562,7 +1580,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:37,disc:37,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'FundedFirm',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:59,disc:35.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:60,disc:48,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:79,disc:55.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:49,disc:29.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:111,disc:85.47,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:99,disc:89.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
@@ -1575,7 +1592,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:72,disc:55.44,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:64,disc:49.28,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:55,disc:42.35,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:59,disc:41.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:39,disc:23.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'2-Step',name:'Alpha Capital',plan:'Alpha Pro 10%',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:95,disc:76,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:89,disc:80,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
@@ -1585,9 +1601,16 @@ const PF_DATA = {
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:89,disc:89,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:29,disc:29,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:105,disc:105,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
-    {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:179,disc:125.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
   '25k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:199,disc:145.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:199,disc:145.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:199,disc:145.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:225,disc:164.25,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:149,disc:108.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:899,disc:656.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Lite',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:169,disc:169,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'Pass Now Pay Later ($5 now, $184 on pass)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:5,disc:5,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:163,disc:82,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:176,disc:88,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:133,disc:67,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1654,7 +1677,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:68,disc:68,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'FundedFirm',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fundedfirm.com&sz=128',base:119,disc:71.4,code:'AFF2709FF42',url:'https://my.fundedfirm.com?ref=AF8C888C7AFB'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:130,disc:104,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:139,disc:97.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:99,disc:59.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'For Traders',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:179,disc:152.15,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'1-Step',name:'CTI',plan:'1-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=citytradersimperium.com&sz=128',base:179,disc:161.1,code:'HUNT',url:'https://citytradersimperium.com/?referral_code=20e1b7'},
@@ -1668,7 +1690,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:195,disc:150.15,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:175,disc:134.75,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:145,disc:111.65,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:109,disc:76.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'For Traders',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:205,disc:174.25,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:99,disc:64.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:179,disc:161,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
@@ -1679,9 +1700,16 @@ const PF_DATA = {
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:149,disc:126.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:99,disc:64.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:175,disc:175,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
-    {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:349,disc:244.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
   '50k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:379,disc:276.67,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:379,disc:276.67,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:379,disc:276.67,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:375,disc:273.75,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:249,disc:181.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1749,disc:1276.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Lite',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:289,disc:289,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'Pass Now Pay Later ($5 now, $345 on pass)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:5,disc:5,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:247,disc:123,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:346,disc:173,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:233,disc:117,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1749,7 +1777,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:179,disc:107.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:230,disc:184,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:353,disc:271.81,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:249,disc:174.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'For Traders',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:249,disc:211.65,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'1-Step',name:'AquaFunded',plan:'1-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:270,disc:175.5,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:359,disc:215,code:'XMAS',url:'https://www.toponetrader.com/'},
@@ -1761,7 +1788,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:349,disc:268.73,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:299,disc:230.23,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:249,disc:191.73,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:199,disc:139.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:179,disc:116.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'FunderPro',plan:'Classic (2-Step)',logo:'https://www.google.com/s2/favicons?domain=funderpro.com&sz=128',base:299,disc:269,code:'HUNT',url:'https://funderpro.cxclick.com/visit/?bta=48086&brand=funderpro'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:249,disc:149,code:'XMAS',url:'https://www.toponetrader.com/'},
@@ -1770,9 +1796,16 @@ const PF_DATA = {
     {cat:'3-Step',name:'For Traders',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=fortraders.com&sz=128',base:235,disc:199.75,code:'A2FQTJI24Y',url:'https://app.fortraders.com/trading/new-challenge?affiliateCode=A2FQTJI24Y'},
     {cat:'3-Step',name:'AquaFunded',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:175,disc:113.75,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:280,disc:280,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
-    {cat:'Instant',name:'FXIFY',plan:'Instant Funding',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:599,disc:419.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
   ],
   '100k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:549,disc:400.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Classic',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:549,disc:400.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:549,disc:400.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:599,disc:437.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:399,disc:291.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard ($75K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:2499,disc:1824.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'Instant',name:'FXIFY',plan:'Instant Funding Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:4249,disc:3101.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'Pass Now Pay Later ($5 now, $569 on pass)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:5,disc:5,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:413,disc:207,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:521,disc:261,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:450,disc:225,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1834,7 +1867,6 @@ const PF_DATA = {
     {cat:'1-Step',name:'Maven Trading',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:380,disc:380,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'1-Step',name:'Pipstone Capital',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:299,disc:179.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:430,disc:344,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:449,disc:314.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Flex',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:666,disc:512.82,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'FundingPips',plan:'1-Step Labs001',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:99,disc:76.23,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT',alt:true},
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:652,disc:502.04,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
@@ -1847,7 +1879,6 @@ const PF_DATA = {
     {cat:'2-Step',name:'The Funded Room',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=thefundedroom.com&sz=128',base:149,disc:149,code:'',url:'https://thefundedroom.com/dashboard'},
     {cat:'2-Step',name:'Maven Trading',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:440,disc:440,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
     {cat:'2-Step',name:'Pipstone Capital',plan:'2-Step',logo:'https://www.google.com/s2/favicons?domain=pipstonecapital.com&sz=128',base:269,disc:161.4,code:'PIPMAS',url:'https://pipstonecapital.com//?affId=1i73rqyvLi'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:349,disc:244.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:299,disc:194.35,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:540,disc:540,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
     {cat:'3-Step',name:'Maven Trading',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=maventrading.com&sz=128',base:299,disc:299,code:'',url:'https://maventrading.com?ref=ndyxmdq'},
@@ -1856,6 +1887,16 @@ const PF_DATA = {
     {cat:'3-Step',name:'Lark Funding',plan:'3-Step',logo:'https://www.google.com/s2/favicons?domain=larkfunding.com&sz=128',base:370,disc:370,code:'HUNT',url:'https://dashboard.larkfunding.com/challenges?affiliateId=HUNT'},
   ],
   '200k': [
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1049,disc:765.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'1-Step',name:'FXIFY',plan:'One Phase ($400K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:2950,disc:2153.5,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1049,disc:765.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard ($400K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:2950,disc:2153.5,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro ($150K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:849,disc:619.77,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1099,disc:802.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Pro ($250K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1350,disc:985.5,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:799,disc:583.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774'},
+    {cat:'3-Step',name:'FXIFY',plan:'Three Phase ($400K account)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:1599,disc:1167.27,code:'NEW27',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
+    {cat:'1-Step',name:'FXIFY',plan:'Pass Now Pay Later ($5 now, $1,029 on pass)',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:5,disc:5,code:'',aff:'HUNT',url:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',alt:true},
     {cat:'1-Step',name:'GOAT Funded',plan:'1-Step GOAT',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:747,disc:373,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step GOAT ($150K account)',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:842,disc:421,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt',alt:true},
     {cat:'2-Step',name:'GOAT Funded',plan:'2-Step Premium',logo:'https://www.google.com/s2/favicons?domain=goatfundedtrader.com&sz=128',base:950,disc:475,code:'NEWYEAR50',url:'https://app.goatfundedtrader.com/home?code=fundedhunt'},
@@ -1894,10 +1935,8 @@ const PF_DATA = {
     {cat:'2-Step',name:'FundingPips',plan:'2-Step Pro',logo:'https://www.google.com/s2/favicons?domain=fundingpips.com&sz=128',base:919,disc:707.63,code:'HUNT',url:'https://app.fundingpips.com/register?referral_code=HUNT'},
     {cat:'1-Step',name:'Alpha Capital',plan:'Alpha One (1-Step)',logo:'https://www.google.com/s2/favicons?domain=alphacapitalgroup.uk&sz=128',base:795,disc:636,code:'HUNT',url:'https://alphacapitalgroup.uk/?ref=HUNT'},
     {cat:'1-Step',name:'AquaFunded',plan:'1-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:860,disc:559,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
-    {cat:'1-Step',name:'FXIFY',plan:'One Phase',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:849,disc:594.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'1-Step',name:'Funded Trading Plus',plan:'Experienced (1-Step)',logo:'https://www.google.com/s2/favicons?domain=fundedtradingplus.com&sz=128',base:849,disc:764,code:'HUNT',url:'https://www.fundedtradingplus.com/?ref=HUNT'},
     {cat:'1-Step',name:'Top One Trader',plan:'1-Step',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:999,disc:599,code:'XMAS',url:'https://www.toponetrader.com/'},
-    {cat:'2-Step',name:'FXIFY',plan:'Two Phase Standard',logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',base:649,disc:454.3,code:'MERRY30',url:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774'},
     {cat:'2-Step',name:'AquaFunded',plan:'2-Step Standard',logo:'https://www.google.com/s2/favicons?domain=aquafunded.com&sz=128',base:562,disc:365.3,code:'XMAS',url:'https://www.aquafunded.com/?afmc=6ty'},
     {cat:'2-Step',name:'Top One Trader',plan:'2-Step Plus',logo:'https://www.google.com/s2/favicons?domain=toponetrader.com&sz=128',base:849,disc:509,code:'XMAS',url:'https://www.toponetrader.com/'},
     {cat:'2-Step',name:'FTMO',plan:'2-Step Challenge',logo:'https://www.google.com/s2/favicons?domain=ftmo.com&sz=128',base:1080,disc:1080,code:'',url:'https://trader.ftmo.com/?affiliates=UtHttwUZhrPcEZnkgNhe'},
@@ -1931,7 +1970,8 @@ function pfRules(f, r){
 function pfAttr(f, r){ return f ? ' data-firm="'+pfEsc(f.id)+'" data-name="'+pfEsc(f.name)+'" data-offer="'+pfEsc(r.code||'')+'"' : ''; }
 function pfAct(f, r){
   var code = r.code ? '<button type="button" data-code="'+pfEsc(r.code)+'" title="Copy code">'+pfEsc(r.code)+'</button>' : (pfOff(r) ? '<span class="pfx-auto">No code needed</span>' : '');
-  return '<div class="pfx-act"><a href="'+pfEsc(r.url)+'" target="_blank" rel="noopener"'+pfAttr(f,r)+'>Buy</a>'+code+'</div>';
+  var aff = r.aff ? '<span class="pfx-auto">Enter both codes</span><button type="button" data-code="'+pfEsc(r.aff)+'" title="Copy affiliate code">'+pfEsc(r.aff)+'</button>' : '';
+  return '<div class="pfx-act"><a href="'+pfEsc(r.url)+'" target="_blank" rel="noopener"'+pfAttr(f,r)+'>Buy</a>'+aff+code+'</div>';
 }
 function pfGroups(type, withAlt){
   var g={};
@@ -1974,7 +2014,7 @@ function pfRender() {
     var specs=[['Target',rl.target],['Daily loss',rl.daily],['Max loss',rl.maxDD],['Split',rl.split]].map(function(v){ return '<div><i>'+v[0]+'</i>'+pfEsc(v[1]||'See firm')+'</div>'; }).join('');
     return '<div class="pfx-row"><div class="pfx-rk">'+(r.alt?'':i+1)+'</div><div class="pfx-firm"><img class="pfx-logo" src="'+pfEsc(r.logo)+'" alt=""><div><b>'+pfEsc(x.f?x.f.name:x.name)+'</b><span class="p">'+pfEsc(r.plan)+'</span>'+(r.alt?'<span class="p">Different size or fee structure, not ranked</span>':'')+pfTrust(x.f)+'</div></div><div class="pfx-specs">'+specs+'</div><div class="pfx-price">'+(pfOff(r)?'<s>'+pfMoney(r.base)+'</s> <em>'+pfOff(r)+'% OFF</em>':'')+'<b>'+pfMoney(r.disc)+'</b></div>'+pfAct(x.f,r)+
       (more?'<button type="button" class="pfx-more" data-more="'+pfEsc(x.name)+'" aria-expanded="'+o+'">'+(o?'Hide plans':'+'+more+' more plan'+(more>1?'s':''))+'</button>':'')+
-      (o?'<div class="pfx-sub">'+x.rows.slice(1).map(function(p){ var pr=pfRules(x.f,p); return '<div class="pfx-sl"><span>'+pfEsc(p.plan)+(pr&&pr.maxDD?' · max loss '+pfEsc(pr.maxDD):'')+(p.code?' · code '+pfEsc(p.code):'')+'</span><span><b>'+pfMoney(p.disc)+'</b><a href="'+pfEsc(p.url)+'" target="_blank" rel="noopener"'+pfAttr(x.f,p)+'>Buy</a></span></div>'; }).join('')+'</div>':'')+'</div>';
+      (o?'<div class="pfx-sub">'+x.rows.slice(1).map(function(p){ var pr=pfRules(x.f,p); return '<div class="pfx-sl"><span>'+pfEsc(p.plan)+(pr&&pr.maxDD?' · max loss '+pfEsc(pr.maxDD):'')+(p.code?' · code '+pfEsc(p.code):'')+(p.aff?' + affiliate '+pfEsc(p.aff):'')+'</span><span><b>'+pfMoney(p.disc)+'</b><a href="'+pfEsc(p.url)+'" target="_blank" rel="noopener"'+pfAttr(x.f,p)+'>Buy</a></span></div>'; }).join('')+'</div>':'')+'</div>';
   }).join('') || '<div class="pfx-empty">No firm matches. Try another size or type, or turn off a filter.</div>';
 }
 
@@ -4887,24 +4927,26 @@ const FIRMS=[
   {id:'fxify',
   market:'CFD',
   rating:4.3,reviewCount:6899,tpDist:[78,7,2,1,12],
-  discount:'Flat 30% OFF + 90% Profit Split',discountCode:'MERRY30',affiliateCode:'HUNT',affiliateId:'7774',
-  badge:'MERRY30: Flat 30% OFF + 90% Profit Split · Must also enter affiliate code HUNT',
+  discount:'27% OFF + All Add-ons Free',discountCode:'NEW27',affiliateCode:'HUNT',affiliateId:'7774',
+  badge:'New Year: NEW27 27% OFF + all add-ons free · Also enter affiliate code HUNT',
   founded:2023,country:'UK',
   logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',
   name:'FXIFY',emoji:'🔥',
   color:'#FF6B35',bg:'linear-gradient(135deg,#1a0a00,#2d1500)',
-  tagline:'Broker-Backed · 6 Account Types · $40M+ Paid · Scale to $4M · 250K+ Traders',
-  minCapital:'$5,000',maxCapital:'$400,000',
+  tagline:'1, 2 and 3 Phase, Instant and Pay Later · $1K to $400K · 27% OFF',
+  minCapital:'$1,000',maxCapital:'$400,000',
   maxFunding:'$400,000',
-  profitSplit:'75-100%',
-  payoutSpeed:'On Demand',
-  payoutFreq:'On Demand (Monthly default, Bi-weekly add-on)',
+  profitSplit:'Up to 90% (more with add-ons)',
+  payoutSpeed:'See firm terms',
+  payoutFreq:'See firm terms',
   drawdown:'Varies by plan - Trailing or Static',
-  phases:'1 Phase | 2 Phase Standard | 2 Phase Pro (Static) | 3 Phase | Instant | Lightning',
+  phases:'One Phase | Two Phase (Classic, Standard, Pro) | Three Phase | Instant (Standard, Lite) | Pass Now Pay Later',
   allowScalping: true,allowNews: true,allowSwing: true,
   website:'fxify.com',
-  websiteUrl:'https://fxify.com?affiliateCode=HUNT&discountCode=MERRY30&affiliateId=7774',
-  about:`FXIFY is a UK-based broker-backed proprietary trading firm that launched in 2023 and has quickly become one of the most trader-friendly prop firms in the industry. Backed by FXIFY Markets Ltd (licensed in Labuan, Malaysia, regulated through FXPIG), FXIFY offers genuine broker infrastructure behind every account - not just simulated capital on a demo server. The firm has paid out over $40 million to 250,000+ traders across 200 countries. FXIFY holds a 4.3 out of 5 rating on Trustpilot with over 6,800 reviews. What separates FXIFY from most prop firms is the sheer variety of account types and the ability to customise your account at checkout - choose your drawdown type (trailing or static), your leverage, your profit split add-on, and your payout frequency. Six distinct evaluation programs cover every trading style: One Phase (fastest path to funding), Two Phase Standard (trailing drawdown, on-demand payouts), Two Phase Pro (NEW - static drawdown, up to 100% split), Three Phase (cheapest entry, static drawdown), Lightning Challenge (7-day fast-track), and Instant Funding (no evaluation). The firm also offers dedicated Crypto challenge accounts. All standard challenge accounts have no time limit, fee refund on first payout, no minimum profit targets for withdrawals, and scaling up to $4,000,000.`,
+  websiteUrl:'https://fxify.com?affiliateCode=HUNT&discountCode=NEW27&affiliateId=7774',
+  about:`FXIFY is a broker-backed proprietary trading firm launched in 2023. It sells One, Two and Three Phase evaluations, Instant Funding (Standard and Lite) and Pass Now Pay Later, from $1K to $400K. Its futures program trades as Futureify.
+
+🎯 CURRENT OFFER: Enter discount code NEW27 for 27% OFF with all add-ons free, and also enter affiliate code HUNT in the separate affiliate field at checkout. NEW27 does not show on Instant Funding Lite or Pass Now Pay Later. Prices checked 29 Dec 2026.`,
   headquarters:'UK - FXIFY Markets Ltd, Labuan, Malaysia (licensed)',
   platforms:'MetaTrader 4 (MT4), MetaTrader 5 (MT5), DXTrade, TradingView',
   instruments:'300+ including Forex, Metals, Indices, Stocks, Commodities, Crypto',
@@ -4912,29 +4954,18 @@ const FIRMS=[
   minTradingDays:'5 minimum (1/2/3-Phase) | 3 minimum (Lightning, must complete in 7 days)',
   scaling:'10% profit in 3 months (2 profitable) = +25% scale. Then doubles every 3 months. $400K to $4M path.',
   pros:[
-    'Broker-backed - FXIFY Markets Ltd licensed in Labuan, Malaysia. Real infrastructure.',
-    '$40M+ paid out to 250,000+ traders across 200 countries',
-    '6 account types covering every trading style - most flexible lineup in the industry',
-    'Two Phase Pro (NEW) - static drawdown with up to 100% profit split',
-    'Customisable at checkout: drawdown type, leverage, split, payout frequency',
-    'No time limit on 1, 2, and 3 Phase challenges',
-    'On-demand payouts after first profitable funded trade - no minimum profit target',
-    '100% fee refund with first payout on all evaluation accounts',
-    'Martingale and grid trading allowed on standard accounts',
-    'EAs fully supported on MT4/MT5 across all standard challenge types',
-    'Scale to $4,000,000 - one of the highest scaling ceilings in the industry',
-    '300+ instruments including stocks - broader than most prop firms',
-    'News trading allowed on all standard accounts',
+    '27% OFF with NEW27 and all add-ons free',
+    'Backed by a broker',
+    'Six program choices, sizes from $1K to $400K',
+    'Static drawdown option on Two Phase Classic',
+    'Refundable fee on One, Two Standard and Three Phase',
   ],
   cons:[
-    'EAs not allowed on Instant Funding or Lightning accounts',
-    'News trading restricted on Instant Funding and Lightning accounts',
-    'Lightning Challenge has a hard 7-day time limit - not for slow traders',
-    'Consistency rule applies on Two Phase Classic (25%) and Lightning (30%) funded accounts',
-    'Daily drawdown on One Phase (3%) is tighter than Two Phase (4%)',
-    'Instant Funding uses trailing drawdown - no static option',
-    'Not available in USA, Russia, Belarus, Iran, North Korea, and OFAC-listed countries',
-    'Max Drawdown locks at starting balance after each payout - reduces safety buffer',
+    'Two codes to enter at checkout',
+    'Instant Standard fees are high on large sizes',
+    '25% consistency rule on funded Two Phase Classic',
+    '20% consistency rule on Instant Lite',
+    'Offers change often',
   ],
   trustScore:82,
   trustItems:[
@@ -4943,69 +4974,142 @@ const FIRMS=[
     '✅ 4.3 out of 5 on Trustpilot - 6,800+ reviews',
     '✅ Founded 2023 - approaching 3 years of operation',
     '✅ 100% fee refund on first payout for all evaluation accounts',
-    '✅ 6 distinct account types with full rule transparency',
+    '✅ Six programs with published rules',
     '✅ Featured in major financial press',
-    '⚠️ Instant Funding and Lightning have tighter restrictions (no EAs, no news trading)',
+    '⚠️ Instant plans carry tighter rules - check before buying',
     '⚠️ Max drawdown locks at starting balance post-payout - manage risk carefully',
     '⚠️ Not available in USA and OFAC-restricted countries',
-    '⚠️ Consistency rule applies on Two Phase Classic and Lightning funded accounts',
+    '⚠️ Consistency rule on Two Phase Classic and Instant Lite',
   ],
   challenges:[
-    {size:'$5K',   plan:'One Phase',          fee:'$39',  target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'One Phase',          fee:'$79',  target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'One Phase',          fee:'$139', target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'One Phase',          fee:'$249', target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:true, scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'One Phase',          fee:'$449', target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'One Phase',          fee:'$849', target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$400K', plan:'One Phase',          fee:'$1499',target:'10%',       daily:'3%',maxDD:'6% Trailing', split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$5K',   plan:'Two Phase Standard', fee:'$29',  target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'Two Phase Standard', fee:'$59',  target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'Two Phase Standard', fee:'$109', target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:true, scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'Two Phase Standard', fee:'$199', target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'Two Phase Standard', fee:'$349', target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'Two Phase Standard', fee:'$649', target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$400K', plan:'Two Phase Standard', fee:'$1199',target:'10%+5%',    daily:'4%',maxDD:'10% Trailing',split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$5K',   plan:'Two Phase Pro (Static)',fee:'$39', target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'Two Phase Pro (Static)',fee:'$75', target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'Two Phase Pro (Static)',fee:'$139',target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:true, scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'Two Phase Pro (Static)',fee:'$249',target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'Two Phase Pro (Static)',fee:'$449',target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'Two Phase Pro (Static)',fee:'$849',target:'5%+10%',  daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$400K', plan:'Two Phase Pro (Static)',fee:'$1599',target:'5%+10%', daily:'4%',maxDD:'10% Static',  split:'100%',payout:'Bi-weekly',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$5K',   plan:'Three Phase',        fee:'$19',  target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$10K',  plan:'Three Phase',        fee:'$39',  target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$25K',  plan:'Three Phase',        fee:'$69',  target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$50K',  plan:'Three Phase',        fee:'$129', target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$100K', plan:'Three Phase',        fee:'$239', target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$200K', plan:'Three Phase',        fee:'$449', target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$400K', plan:'Three Phase',        fee:'$849', target:'5%+5%+5%',  daily:'4%',maxDD:'5% Static',  split:'75%',payout:'On Demand',popular:false,scalping:true,news:true,weekend:true},
-    {size:'$5K',   plan:'Lightning',          fee:'$49',  target:'5% in 7 days',daily:'3%',maxDD:'4% Static',split:'75%',payout:'After 7 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$10K',  plan:'Lightning',          fee:'$99',  target:'5% in 7 days',daily:'3%',maxDD:'4% Static',split:'75%',payout:'After 7 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$25K',  plan:'Lightning',          fee:'$199', target:'5% in 7 days',daily:'3%',maxDD:'4% Static',split:'75%',payout:'After 7 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$50K',  plan:'Lightning',          fee:'$349', target:'5% in 7 days',daily:'3%',maxDD:'4% Static',split:'75%',payout:'After 7 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$100K', plan:'Lightning',          fee:'$599', target:'5% in 7 days',daily:'3%',maxDD:'4% Static',split:'75%',payout:'After 7 days',popular:true, scalping:true,news:false,weekend:true},
-    {size:'$5K',   plan:'Instant Funding',    fee:'$99',  target:'No target', daily:'8%',maxDD:'8% Trailing', split:'75%',payout:'Every 14 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$10K',  plan:'Instant Funding',    fee:'$179', target:'No target', daily:'8%',maxDD:'8% Trailing', split:'75%',payout:'Every 14 days',popular:false,scalping:true,news:false,weekend:true},
-    {size:'$25K',  plan:'Instant Funding',    fee:'$349', target:'No target', daily:'8%',maxDD:'8% Trailing', split:'75%',payout:'Every 14 days',popular:true, scalping:true,news:false,weekend:true},
-    {size:'$50K',  plan:'Instant Funding',    fee:'$599', target:'No target', daily:'8%',maxDD:'8% Trailing', split:'75%',payout:'Every 14 days',popular:false,scalping:true,news:false,weekend:true},
+    {size:'$5K', plan:'One Phase', fee:'$59', sale:'$43.07', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'One Phase', fee:'$89', sale:'$64.97', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$15K', plan:'One Phase', fee:'$119', sale:'$86.87', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'One Phase', fee:'$199', sale:'$145.27', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'One Phase', fee:'$379', sale:'$276.67', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'One Phase', fee:'$549', sale:'$400.77', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'One Phase', fee:'$1,049', sale:'$765.77', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$400K', plan:'One Phase', fee:'$2,950', sale:'$2,153.50', target:'10%', daily:'3%', maxDD:'6% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Two Phase Classic', fee:'$59', sale:'$43.07', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Two Phase Classic', fee:'$89', sale:'$64.97', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$15K', plan:'Two Phase Classic', fee:'$119', sale:'$86.87', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Two Phase Classic', fee:'$199', sale:'$145.27', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Two Phase Classic', fee:'$379', sale:'$276.67', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Two Phase Classic', fee:'$549', sale:'$400.77', target:'5%+10%', daily:'4%', maxDD:'10% Static', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Two Phase Standard', fee:'$59', sale:'$43.07', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Two Phase Standard', fee:'$89', sale:'$64.97', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$15K', plan:'Two Phase Standard', fee:'$119', sale:'$86.87', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Two Phase Standard', fee:'$199', sale:'$145.27', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Two Phase Standard', fee:'$379', sale:'$276.67', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Two Phase Standard', fee:'$549', sale:'$400.77', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:true, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'Two Phase Standard', fee:'$1,049', sale:'$765.77', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$400K', plan:'Two Phase Standard', fee:'$2,950', sale:'$2,153.50', target:'10%+5%', daily:'4%', maxDD:'10% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Two Phase Pro', fee:'$129', sale:'$94.17', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Two Phase Pro', fee:'$225', sale:'$164.25', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Two Phase Pro', fee:'$375', sale:'$273.75', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Two Phase Pro', fee:'$599', sale:'$437.27', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Two Phase Pro', fee:'$849', sale:'$619.77', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'Two Phase Pro', fee:'$1,099', sale:'$802.27', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$250K', plan:'Two Phase Pro', fee:'$1,350', sale:'$985.50', target:'4%+8%', daily:'4%', maxDD:'8%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Three Phase', fee:'$39', sale:'$28.47', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Three Phase', fee:'$59', sale:'$43.07', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$15K', plan:'Three Phase', fee:'$79', sale:'$57.67', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Three Phase', fee:'$149', sale:'$108.77', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Three Phase', fee:'$249', sale:'$181.77', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Three Phase', fee:'$399', sale:'$291.27', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'Three Phase', fee:'$799', sale:'$583.27', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$400K', plan:'Three Phase', fee:'$1,599', sale:'$1,167.27', target:'5%+5%+5%', daily:'5%', maxDD:'5%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$1K', plan:'Instant Funding Standard', fee:'$69', sale:'$50.37', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$2.5K', plan:'Instant Funding Standard', fee:'$119', sale:'$86.87', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Instant Funding Standard', fee:'$229', sale:'$167.17', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Instant Funding Standard', fee:'$449', sale:'$327.77', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Instant Funding Standard', fee:'$899', sale:'$656.27', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Instant Funding Standard', fee:'$1,749', sale:'$1,276.77', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$75K', plan:'Instant Funding Standard', fee:'$2,499', sale:'$1,824.27', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Instant Funding Standard', fee:'$4,249', sale:'$3,101.77', target:'No target', daily:'8%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$2.5K', plan:'Instant Funding Lite', fee:'$19', sale:'$19', target:'No target', daily:'3%', maxDD:'4%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$5K', plan:'Instant Funding Lite', fee:'$44', sale:'$44', target:'No target', daily:'3%', maxDD:'4%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Instant Funding Lite', fee:'$89', sale:'$89', target:'No target', daily:'3%', maxDD:'4%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Instant Funding Lite', fee:'$169', sale:'$169', target:'No target', daily:'3%', maxDD:'4%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Instant Funding Lite', fee:'$289', sale:'$289', target:'No target', daily:'3%', maxDD:'4%', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$10K', plan:'Pass Now Pay Later', fee:'$5 + $79 on pass', sale:'$5 + $79 on pass', target:'5%', daily:'4%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$25K', plan:'Pass Now Pay Later', fee:'$5 + $184 on pass', sale:'$5 + $184 on pass', target:'5%', daily:'4%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Pass Now Pay Later', fee:'$5 + $345 on pass', sale:'$5 + $345 on pass', target:'5%', daily:'4%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Pass Now Pay Later', fee:'$5 + $569 on pass', sale:'$5 + $569 on pass', target:'5%', daily:'4%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$200K', plan:'Pass Now Pay Later', fee:'$5 + $1,029 on pass', sale:'$5 + $1,029 on pass', target:'5%', daily:'4%', maxDD:'8% Trailing', split:'Up to 90%', payout:'See firm terms', popular:false, scalping:null,news:null,weekend:null},
   ],
   rules:[
-    {rule:'One Phase',detail:'10% profit target. 3% daily loss limit. 6% max trailing drawdown. No time limit. Minimum 5 trading days. On-demand payouts after first profitable funded trade. Fee refunded with first payout.',type:'requirement'},
-    {rule:'Two Phase Standard (Trailing)',detail:'Phase 1: 10% target. Phase 2: 5% target. 4% daily loss. 10% max trailing drawdown. No time limit. Minimum 5 days per phase. On-demand payouts. Up to 90% split.',type:'requirement'},
-    {rule:'Two Phase Pro - NEW (Static)',detail:'Phase 1: 5% target. Phase 2: 10% target. 4% daily loss. 10% max STATIC drawdown. No time limit. Minimum 5 days per phase. Bi-weekly payouts. Up to 100% split. Best for consistent swing traders.',type:'allowed'},
-    {rule:'Three Phase',detail:'Three phases. Each phase: 5% target. 4% daily loss. 5% max STATIC drawdown. No time limit. Minimum 5 days per phase. On-demand payouts. Cheapest entry point across all FXIFY programs.',type:'requirement'},
-    {rule:'Lightning Challenge',detail:'Single phase. 5% target. MUST complete in 7 calendar days. Minimum 3 trading days. 3% daily loss. 4% static max drawdown. No EAs. No news trading. 30% consistency rule on funded account. Up to $100K only.',type:'warning'},
-    {rule:'Instant Funding',detail:'No evaluation - funded from day one. 8% daily loss. 8% trailing max drawdown. Payouts every 14 days. No EAs. No news trading within 30 minutes of high-impact events. No copy trading from external accounts.',type:'requirement'},
-    {rule:'Trailing Drawdown Lock',detail:'On One Phase and Two Phase Standard accounts, when you request a payout, the max drawdown locks at your starting balance. Profits withdrawn reduce your safety buffer. Manage position sizing after payouts carefully.',type:'warning'},
-    {rule:'Static Drawdown (2 Phase Pro and 3 Phase)',detail:'Static means the drawdown floor is fixed at a percentage of your original starting balance for the entire life of the account. It never moves up as your equity grows, giving you more predictability.',type:'allowed'},
-    {rule:'Consistency Rule',detail:'Only applies to Lightning (30%) and Two Phase Classic (25%) funded accounts. No consistency rule on One Phase, Two Phase Standard, Two Phase Pro, Three Phase, or Instant Funding.',type:'warning'},
-    {rule:'Expert Advisors (EAs)',detail:'Fully allowed on MT4/MT5 for One Phase, Two Phase Standard, Two Phase Pro, and Three Phase. EAs are NOT allowed on Lightning or Instant Funding accounts.',type:'allowed'},
-    {rule:'News Trading',detail:'Allowed on One Phase, Two Phase Standard, Two Phase Pro, and Three Phase. NOT allowed on Lightning or Instant Funding. High-leverage news trading and toxic flow are prohibited across all programs.',type:'allowed'},
-    {rule:'Scaling Plan',detail:'10% profit in first 3 months (min 2 profitable months) = +25% account increase. Then every 3 months with 10% profit and 2 profitable months the balance doubles. Path: $400K to $4M.',type:'allowed'},
-    {rule:'Minimum Payout',detail:'Minimum withdrawal is $50 across all programs. No minimum profit target to request payout on evaluation-funded accounts after first successful funded trade.',type:'allowed'},
-    {rule:'Inactivity',detail:'Accounts inactive for 60 consecutive days are automatically breached across all programs.',type:'warning'},
-    {rule:'Prohibited Strategies',detail:'HFT, reverse hedging, group hedging, latency arbitrage, order book spamming, herd trading, statistical arbitrage, tick scalping, and toxic trading are strictly prohibited across all programs.',type:'warning'},
-    {rule:'Country Restrictions',detail:'Not available to residents of USA, Russia, Belarus, Iran, North Korea, and all OFAC-sanctioned countries.',type:'warning'},
+    {rule:'Discount Code at Checkout',detail:'Enter NEW27 for 27% OFF with all add-ons free. Not shown on Instant Lite or Pass Now Pay Later.',type:'allowed'},
+    {rule:'Affiliate Code at Checkout',detail:'Enter HUNT in the separate affiliate field at checkout. This is a different field from the discount code.',type:'requirement'},
+    {rule:'One Phase',detail:'10% target. 3% daily loss. 6% trailing drawdown.',type:'requirement'},
+    {rule:'Two Phase Classic',detail:'Targets 5% then 10%. 4% daily loss. 10% static drawdown. 25% consistency when funded.',type:'requirement'},
+    {rule:'Two Phase Standard',detail:'Targets 10% then 5%. 4% daily loss. 10% trailing drawdown.',type:'requirement'},
+    {rule:'Two Phase Pro',detail:'Targets 4% then 8%. 4% daily loss. 8% max loss.',type:'requirement'},
+    {rule:'Three Phase',detail:'5% target in each phase. 5% daily loss. 5% max drawdown.',type:'requirement'},
+    {rule:'Instant Standard and Lite',detail:'Standard: 8% daily, 8% trailing. Lite: 3% daily, 4% max drawdown, 20% consistency.',type:'warning'},
+    {rule:'Pass Now Pay Later',detail:'$5 entry, activation fee only if you pass. 5% target, 4% daily loss, 8% trailing drawdown.',type:'allowed'},
+  ]
+},
+  {id:'fxify-futures',
+  market:'Futures',
+  rating:4.3,reviewCount:6899,tpDist:[78,7,2,1,12],
+  discount:'35% OFF',discountCode:'DEC35',affiliateCode:'HUNT',affiliateId:'7774',
+  badge:'DEC35: 35% OFF all plans · Also enter affiliate code HUNT',
+  founded:2023,country:'UK',
+  logo:'https://www.google.com/s2/favicons?domain=fxify.com&sz=128',
+  name:'FXIFY Futures (Futureify)',emoji:'🔥',
+  color:'#FF6B35',bg:'linear-gradient(135deg,#1a0a00,#2d1500)',
+  tagline:'Flex and Direct · $50K to $150K · 90% Split · 35% OFF',
+  minCapital:'$50K',maxCapital:'$150K',
+  maxFunding:'See firm terms',
+  profitSplit:'90% (Flex can add up to 100%)',
+  payoutSpeed:'See firm terms',
+  payoutFreq:'Flex: every 5 winning days | Direct: any time',
+  drawdown:'See firm terms',
+  phases:'Flex (1-Step) | Direct (Instant)',
+  allowScalping: true,allowNews: true,allowSwing: true,
+  website:'futureify.com',
+  websiteUrl:'https://futureify.com/?affiliateCode=HUNT&discountCode=DEC35&affiliateId=7774',
+  about:`Futureify is the futures program backed by FXIFY. It sells the Flex one step evaluation and Direct instant funded accounts in $50K, $100K and $150K sizes, with no activation fee.
+
+🎯 CURRENT OFFER: Enter discount code DEC35 for 35% OFF (first challenge: WELCOME40 for 40% OFF), and also enter affiliate code HUNT at checkout. Prices checked 29 Dec 2026.`,
+  headquarters:'UK - FXIFY Markets Ltd, Labuan, Malaysia (licensed)',
+  platforms:'MetaTrader 4 (MT4), MetaTrader 5 (MT5), DXTrade, TradingView',
+  instruments:'300+ including Forex, Metals, Indices, Stocks, Commodities, Crypto',
+  leverage:'1:30 standard (FX/Gold up to 1:50 with add-on)',
+  minTradingDays:'5 minimum (1/2/3-Phase) | 3 minimum (Lightning, must complete in 7 days)',
+  scaling:'10% profit in 3 months (2 profitable) = +25% scale. Then doubles every 3 months. $400K to $4M path.',
+  pros:[
+    '35% OFF with DEC35, 40% on a first challenge with WELCOME40',
+    '90% profit split',
+    'No activation fee',
+    'NinjaTrader, TradingView and Tradovate',
+  ],
+  cons:[
+    'New futures brand with little track record',
+    'Flex evaluation is limited to 30 days',
+    'Direct has a 25% consistency rule and payout caps',
+    'DEC35 is a December offer and may end soon',
+  ],
+  trustScore:55,
+  trustItems:[
+    '✅ Backed by FXIFY',
+    '⚠️ Futures brand has little track record',
+    '⚠️ Trustpilot score shown is for FXIFY, not the futures brand',
+  ],
+  challenges:[
+    {size:'$50K', plan:'Flex', fee:'$179', sale:'$116.35', target:'$3,000', daily:'$1,000', maxDD:'$1,750', split:'90%', payout:'Every 5 winning days', popular:true, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Flex', fee:'$299', sale:'$194.35', target:'$6,000', daily:'$2,000', maxDD:'$3,250', split:'90%', payout:'Every 5 winning days', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Flex', fee:'$449', sale:'$291.85', target:'$9,000', daily:'$3,000', maxDD:'$4,500', split:'90%', payout:'Every 5 winning days', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$50K', plan:'Direct', fee:'$579', sale:'$376.35', target:'$3,000 goal', daily:'$1,000', maxDD:'$1,750', split:'90%', payout:'Any time', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$100K', plan:'Direct', fee:'$779', sale:'$506.35', target:'$6,000 goal', daily:'$2,000', maxDD:'$3,250', split:'90%', payout:'Any time', popular:false, scalping:null,news:null,weekend:null},
+    {size:'$150K', plan:'Direct', fee:'$959', sale:'$623.35', target:'$9,000 goal', daily:'$2,500', maxDD:'$4,500', split:'90%', payout:'Any time', popular:false, scalping:null,news:null,weekend:null},
+  ],
+  rules:[
+    {rule:'Discount Code at Checkout',detail:'Enter DEC35 for 35% OFF, or WELCOME40 for 40% OFF on a first challenge.',type:'allowed'},
+    {rule:'Affiliate Code at Checkout',detail:'Also enter affiliate code HUNT.',type:'requirement'},
+    {rule:'Flex',detail:'One step, 30 day evaluation. 50% consistency in evaluation, 40% when funded. Payout every 5 winning days.',type:'requirement'},
+    {rule:'Direct',detail:'Funded on purchase. 25% consistency. Payout any time, capped at $2,000 to $3,500 per request by size.',type:'warning'},
   ]
 },
   {id:'fundednext',
@@ -7989,6 +8093,7 @@ function firmCardHTML(f, showScore) {
     </div>
     <div class="fc2-ft">
       ${f.discountCode?`<button class="fc2-code" title="Click to copy code" onclick="fcCopy('${safeCode}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${f.discountCode}</span><span class="fc2-cl">Copy</span></button>`:'<span></span>'}
+      ${f.affiliateCode?`<button class="fc2-code" title="Affiliate code, enter it too" onclick="fcCopy('${f.affiliateCode}',this,event)"><span class="fc2-cv">+ ${f.affiliateCode}</span><span class="fc2-cl">Copy</span></button>`:''}
       <button class="fc2-btn o" onclick="event.stopPropagation();addToCompare('${f.id}')">Compare</button>
       <button class="fc2-btn g" onclick="event.stopPropagation();visitFirm('${f.id}')">Visit →</button>
     </div>
@@ -8054,7 +8159,7 @@ function hxFinderRender(){
          +'<div class="hx-gr"><div class="hx-fn">'+f.name+(f.tpWarn?' <span class="tp-warn" title="Trustpilot is withholding this firm\'s rating">⚠</span>':'')+(off?'<span class="hx-off">'+off+'% off</span>':'')+'</div>'
          +'<div class="hx-fm">'+r.plan+' · trust '+f.trustScore+'/100 · '+f.rating+'★</div></div>'
          +'<div class="hx-pr"><b class="'+(i===0?'hx-gt':'')+'">$'+fhPx(r.disc)+'</b>'+(off?'<s>$'+fhPx(r.base)+'</s>':'')+'</div>'
-         +'<div class="hx-acts">'+(code?'<button class="fc2-code" title="Click to copy code" onclick="fcCopy(\''+sc+'\',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">'+code+'</span><span class="fc2-cl">Copy</span></button>':'')+'<button class="hx-btn g s" onclick="visitFirm(\''+f.id+'\')">Visit →</button></div></div>';
+         +'<div class="hx-acts">'+(code?'<button class="fc2-code" title="Click to copy code" onclick="fcCopy(\''+sc+'\',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">'+code+'</span><span class="fc2-cl">Copy</span></button>':'')+(f.affiliateCode?'<span style="font-size:11px;color:var(--gold)">+ affiliate '+f.affiliateCode+'</span>':'')+'<button class="hx-btn g s" onclick="visitFirm(\''+f.id+'\')">Visit →</button></div></div>';
       }).join('') : '<div style="padding:26px;text-align:center;color:var(--muted)">No '+_hxF.type+' price on file for '+_hxF.size.toUpperCase()+(_hxF.trusted?' among trusted firms':'')+'. Try another size or type.</div>')+'</div>'
    +'<div class="hx-more"><span>Prices are the challenge fee after the firm\'s code. Plan names differ between firms, so check the rules before you buy.</span><a onclick="nav(\'pricefinder\')">Full Price Finder →</a></div>';
 }
@@ -8309,7 +8414,7 @@ function renderCompareTable() {
   body += yn('News trading','allowNews') + yn('Scalping','allowScalping') + yn('Swing / weekend','allowSwing') + yn('No time limit','noTimeLimit');
 
   body += `<tr class="sec"><td colspan="${firms.length+1}">Get the deal</td></tr>`;
-  body += `<tr><td>Code</td>${firms.map(f=>{const c=(f.discountCode||'').replace(/'/g,"\\'");return `<td>${f.discountCode?`<button class="fc2-code" title="Click to copy code" onclick="fcCopy('${c}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${f.discountCode}</span><span class="fc2-cl">Copy</span></button>`:'<span class="cx-no"> - </span>'}</td>`}).join('')}</tr>`;
+  body += `<tr><td>Code</td>${firms.map(f=>{const c=(f.discountCode||'').replace(/'/g,"\\'");return `<td>${f.discountCode?`<button class="fc2-code" title="Click to copy code" onclick="fcCopy('${c}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${f.discountCode}</span><span class="fc2-cl">Copy</span></button>`:'<span class="cx-no"> - </span>'}${(f.affiliateCode?`<div style="font-size:11px;color:var(--gold);margin-top:4px">Also enter affiliate code <b>${f.affiliateCode}</b></div>`:'')}</td>`}).join('')}</tr>`;
   body += `<tr><td></td>${firms.map(f=>`<td><button class="fc2-btn g" onclick="visitFirm('${f.id}')">Visit →</button></td>`).join('')}</tr>`;
 
   document.getElementById('compareResults').innerHTML = `
@@ -9961,6 +10066,7 @@ const KNOWN_FIRMS = [
   {id:'funding-pips',name:'FundingPips',emoji:'🚀'},
   {id:'the-5pers',name:'The5ers',emoji:'5️⃣'},
   {id:'fxify',name:'FXIFY',emoji:'⚡'},
+  {id:'fxify-futures',name:'FXIFY Futures',emoji:'⚡'},
   {id:'e8-markets',name:'E8 Markets',emoji:'8️⃣'},
   {id:'alpha-capital',name:'Alpha Capital',emoji:'🔺'},
   {id:'cti',name:'City Traders Imperium',emoji:'🎓'},
@@ -10709,7 +10815,7 @@ Net profit: $25,000 − $425 = <strong>$24,575 from just a $250 entry</strong>
 <tr><th>Firm</th><th>Restriction</th><th>What Is Banned</th></tr>
 <tr><td>Apex Trader Funding</td><td>Partial</td><td>Directional news scalping prohibited</td></tr>
 <tr><td>Alpha Capital Group</td><td>Yes</td><td>2-minute average trade duration on funded</td></tr>
-<tr><td>FXIFY Lightning/Instant</td><td>Yes</td><td>EAs and automated scalping banned</td></tr>
+<tr><td>FXIFY Instant</td><td>Yes</td><td>EAs and automated scalping banned</td></tr>
 <tr><td>FTMO</td><td>For EAs only</td><td>Automated scalpers must average 3+ min per trade</td></tr>
 </table></div>
 <h3>🤖 Scalping vs HFT - Know the Difference</h3>
@@ -10732,7 +10838,7 @@ Net profit: $25,000 − $425 = <strong>$24,575 from just a $250 entry</strong>
 <tr><td>Funded Trading Plus</td><td>✅ Allowed</td><td>Not permitted on Instant Funding plan</td></tr>
 <tr><td>Topstep</td><td>✅ Allowed</td><td>Slippage risk is entirely yours</td></tr>
 <tr><td>Apex Trader Funding</td><td>⚠️ Partial</td><td>No directional news scalping allowed</td></tr>
-<tr><td>FXIFY</td><td>⚠️ Restricted</td><td>10-minute window ban on Lightning and Instant plans</td></tr>
+<tr><td>FXIFY</td><td>⚠️ Restricted</td><td>10-minute window ban on Instant plans</td></tr>
 <tr><td>Alpha Capital Group</td><td>⚠️ Restricted</td><td>No trading 4-10 minutes around news on funded accounts</td></tr>
 </table></div>
 <h3>🌙 Overnight and Weekend Holding</h3>
@@ -10999,50 +11105,43 @@ const FIRM_EXTRA = {
   ]
  },
  'fxify':{
-  about:`FXIFY is a UK-based broker-backed proprietary trading firm launched in 2023 and backed by FXIFY Markets Ltd (licensed in Labuan, Malaysia through FXPIG). With $40M+ paid out to 250,000+ traders across 200 countries and a 4.3 out of 5 Trustpilot rating, FXIFY has established itself as one of the most flexible and trader-friendly prop firms in the industry. Six distinct account types cover every trading style - One Phase, Two Phase Standard (trailing drawdown), Two Phase Pro (NEW - static drawdown, up to 100% split), Three Phase, Lightning Challenge, and Instant Funding. All standard challenge accounts have no time limit, 100% fee refund on first payout, and on-demand payouts with no minimum profit targets. The firm also offers dedicated Crypto challenge accounts. Accounts can scale up to $4,000,000. Platforms include MT4, MT5, DXTrade, and TradingView.
+  about:`FXIFY is a broker-backed proprietary trading firm launched in 2023. It sells One, Two and Three Phase evaluations, Instant Funding (Standard and Lite) and Pass Now Pay Later, from $1K to $400K. Its futures program trades as Futureify.
 
-🎯 DISCOUNT: Use code MERRY30 for a flat 30% OFF any FXIFY account, plus a 90% profit split. Separately, enter Affiliate Code HUNT in the affiliate/referral field at checkout - both the discount code and HUNT must be entered together to get the discount and support FundedHunt.`,
-  headquarters:'United Kingdom - FXIFY Markets Ltd, Labuan, Malaysia (licensed)',
-  platforms:'MetaTrader 4 (MT4), MetaTrader 5 (MT5), DXTrade, TradingView',
-  instruments:'300+ including Forex, Metals, Indices, Stocks, Commodities, Crypto',
-  leverage:'1:30 standard (FX/Gold up to 1:50 with add-on)',
-  minTradingDays:'5 minimum (1/2/3-Phase) | 3 minimum (Lightning, must complete in 7 days)',
-  scaling:'10% profit in 3 months (min 2 profitable) = +25% scale. Doubles every 3 months after. Path: $400K to $4M.',
-  pros:[
-    'Broker-backed - FXIFY Markets Ltd licensed in Labuan, Malaysia',
-    '$40M+ paid out to 250,000+ traders in 200 countries',
-    'Two Phase Pro (NEW) - static drawdown with up to 100% profit split',
-    'Six account types - widest choice in the industry',
-    'Customisable at checkout: drawdown type, leverage, split, payout frequency',
-    'No time limit on 1, 2, and 3 Phase challenges',
-    'On-demand payouts after first profitable funded trade',
-    '100% fee refund on all evaluation accounts',
-    'Martingale, grid, and EAs allowed on standard accounts',
-    'News trading allowed on all standard accounts',
-    'Scale to $4,000,000',
-    '300+ instruments including stocks',
-  ],
-  cons:[
-    'EAs not allowed on Instant Funding or Lightning accounts',
-    'News trading restricted on Instant Funding and Lightning',
-    'Lightning has a hard 7-day time limit',
-    'Consistency rule on Two Phase Classic (25%) and Lightning (30%)',
-    'Not available in USA, Russia, Belarus, Iran, North Korea, OFAC countries',
-    'Max Drawdown locks at starting balance after each payout on trailing accounts',
-  ],
+🎯 CURRENT OFFER: Enter discount code NEW27 for 27% OFF with all add-ons free, and also enter affiliate code HUNT in the separate affiliate field at checkout. NEW27 does not show on Instant Funding Lite or Pass Now Pay Later. Prices checked 29 Dec 2026.`,
+  headquarters:'See firm terms',
+  platforms:'MT4, MT5, DXTrade, TradingView',
+  instruments:'Forex, Metals, Indices, Stocks, Commodities, Crypto',
+  leverage:'See firm terms',
+  minTradingDays:'See firm terms for your plan',
+  scaling:'See firm terms',
+  pros:['27% OFF with NEW27 and all add-ons free','Backed by a broker','Six program choices, sizes from $1K to $400K','Static drawdown option on Two Phase Classic','Refundable fee on One, Two Standard and Three Phase'],
+  cons:['Two codes to enter at checkout','Instant Standard fees are high on large sizes','25% consistency rule on funded Two Phase Classic','20% consistency rule on Instant Lite','Offers change often'],
   rules:[
-   {rule:'Discount Code at Checkout',detail:'Enter MERRY30 for a flat 30% OFF any FXIFY account, plus a 90% profit split.',type:'allowed'},
-   {rule:'Affiliate Code at Checkout',detail:'Enter HUNT in the separate affiliate/referral field at checkout. This is a different field from the discount code box - both your discount code (MERRY30) AND the affiliate code HUNT must be entered to get the discount and support FundedHunt.',type:'requirement'},
-   {rule:'One Phase',detail:'10% profit target. 3% daily loss. 6% max trailing drawdown. No time limit. On-demand payouts. Fee refunded with first payout.',type:'requirement'},
-   {rule:'Two Phase Standard (Trailing)',detail:'Phase 1: 10% target. Phase 2: 5% target. 4% daily loss. 10% trailing drawdown. On-demand payouts. Up to 90% split.',type:'requirement'},
-   {rule:'Two Phase Pro - NEW (Static)',detail:'Phase 1: 5% target. Phase 2: 10% target. 4% daily loss. 10% STATIC drawdown. Bi-weekly payouts. Up to 100% split.',type:'allowed'},
-   {rule:'Three Phase',detail:'Three phases of 5% each. 4% daily loss. 5% STATIC drawdown. On-demand payouts. Cheapest entry point.',type:'requirement'},
-   {rule:'Lightning Challenge',detail:'5% target in 7 calendar days. 3% daily loss. 4% static drawdown. No EAs. No news trading. 30% consistency rule on funded. Max $100K.',type:'warning'},
-   {rule:'Instant Funding',detail:'No evaluation - funded from day one. 8% daily loss. 8% trailing drawdown. Payouts every 14 days. No EAs. No news trading.',type:'requirement'},
-   {rule:'Consistency Rule',detail:'Only on Lightning funded (30%) and Two Phase Classic funded (25%). No consistency rule on One Phase, Two Phase Standard, Two Phase Pro, Three Phase, or Instant Funding.',type:'warning'},
-   {rule:'Scaling Plan',detail:'10% profit in 3 months (min 2 profitable) = +25% increase. Then doubles every 3 months. Path: $400K to $4M.',type:'allowed'},
-   {rule:'Inactivity',detail:'Accounts inactive for 60+ consecutive days are automatically breached.',type:'warning'},
-   {rule:'Prohibited',detail:'HFT, reverse hedging, group hedging, latency arbitrage, order book spamming, tick scalping, and toxic trading are prohibited across all programs.',type:'warning'},
+    {rule:'Discount Code at Checkout',detail:'Enter NEW27 for 27% OFF with all add-ons free. Not shown on Instant Lite or Pass Now Pay Later.',type:'allowed'},
+    {rule:'Affiliate Code at Checkout',detail:'Enter HUNT in the separate affiliate field at checkout. This is a different field from the discount code.',type:'requirement'},
+    {rule:'One Phase',detail:'10% target. 3% daily loss. 6% trailing drawdown.',type:'requirement'},
+    {rule:'Two Phase Classic',detail:'Targets 5% then 10%. 4% daily loss. 10% static drawdown. 25% consistency when funded.',type:'requirement'},
+    {rule:'Two Phase Standard',detail:'Targets 10% then 5%. 4% daily loss. 10% trailing drawdown.',type:'requirement'},
+    {rule:'Two Phase Pro',detail:'Targets 4% then 8%. 4% daily loss. 8% max loss.',type:'requirement'},
+    {rule:'Three Phase',detail:'5% target in each phase. 5% daily loss. 5% max drawdown.',type:'requirement'},
+    {rule:'Instant Standard and Lite',detail:'Standard: 8% daily, 8% trailing. Lite: 3% daily, 4% max drawdown, 20% consistency.',type:'warning'},
+    {rule:'Pass Now Pay Later',detail:'$5 entry, activation fee only if you pass. 5% target, 4% daily loss, 8% trailing drawdown.',type:'allowed'}
+  ]
+ },
+ 'fxify-futures':{
+  about:`Futureify is the futures program backed by FXIFY, with Flex and Direct accounts from $50K to $150K.`,
+  headquarters:'See firm terms',
+  platforms:'NinjaTrader, TradingView, Tradovate',
+  instruments:'Futures',
+  leverage:'Not applicable - futures use contract limits',
+  minTradingDays:'See firm terms for your plan',
+  scaling:'See firm terms',
+  pros:['35% OFF with DEC35','90% profit split','No activation fee'],
+  cons:['Little track record','Payout caps on Direct'],
+  rules:[
+    {rule:'Codes',detail:'Enter DEC35 as discount code and HUNT as affiliate code.',type:'allowed'},
+    {rule:'Flex',detail:'One step, 30 days, 50% consistency in evaluation.',type:'target'},
+    {rule:'Direct',detail:'Funded on purchase, 25% consistency, capped payouts.',type:'drawdown'}
   ]
  },
  'topstep':{
@@ -11975,7 +12074,7 @@ function openFirmDetail(id) {
             <div style="font-size:11px;color:var(--muted)">at checkout</div>
           </div>
         </div>
-        ${f.affiliateCode?`<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border2);display:flex;align-items:center;justify-content:space-between"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;">Our Affiliate Code</div><div style="font-family:monospace;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:1px;">${f.affiliateCode} <span style="font-size:10px;font-weight:400;color:var(--muted2);">(applied automatically via link)</span></div></div>`:''}
+        ${f.affiliateCode?`<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border2);display:flex;align-items:center;justify-content:space-between"><div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;">Our Affiliate Code</div><div style="font-family:monospace;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:1px;">${f.affiliateCode} <span style="font-size:10px;font-weight:400;color:var(--muted2);">(enter it at checkout too)</span></div></div>`:''}
       </div>`:(f.noCode?`
       <div style="background:var(--gold-dim);border:1px solid var(--border2);border-radius:12px;padding:16px;margin-bottom:16px">
         <div style="display:flex;align-items:center;justify-content:space-between">
@@ -12012,7 +12111,7 @@ function openFirmDetail(id) {
     <!-- ── CHALLENGES ── -->
     <div id="ov-challenges" class="firm-ov-panel">
       <div class="challenges-intro">
-        🎯 <span><strong style="color:var(--text)">Choose your challenge below.</strong> Compare plans, ${f.discountCode?'copy your discount code, then ':''}click <em>Buy Now</em> to go directly to ${f.name}'s checkout${f.discountCode?' with your discount applied':''}.</span>
+        🎯 <span><strong style="color:var(--text)">Choose your challenge below.</strong> Compare plans, ${f.discountCode?'copy your discount code, then ':''}click <em>Buy Now</em> to go directly to ${f.name}'s checkout${f.discountCode?' with your discount applied':''}.${f.affiliateCode?` <b>Also enter affiliate code ${f.affiliateCode}.</b>`:''}</span>
       </div>
       ${(()=>{
         const groups = {};
@@ -12095,6 +12194,7 @@ function openFirmDetail(id) {
                     <div>
                       <div class="cc-discount-code">${f.discountCode}</div>
                       <div class="cc-discount-copy">Tap to copy code</div>
+                      ${(f.affiliateCode?`<div style="font-size:11px;color:var(--gold);margin-top:4px">Also enter affiliate code <b>${f.affiliateCode}</b></div>`:'')}
                     </div>
                     <div class="cc-discount-pct">${f.discount}</div>
                   </div>`:''}
@@ -12440,7 +12540,7 @@ function qzCard(c, a, i) {
   const sc=code.replace(/'/g,"\\'");
   const off = c.pr && c.pr.r.disc<c.pr.r.base;
   const priceBlock = c.pr
-    ? `<div class="qz-price"><div><div class="qz-pl">${c.pr.size.toUpperCase()} ${c.pr.type}, after code</div><div class="qz-pv">$${fhPx(c.pr.r.disc)}${off?` <s>$${fhPx(c.pr.r.base)}</s>`:''}</div></div>${code&&off?`<button class="fc2-code" title="Copy code" onclick="fcCopy('${sc}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${code}</span><span class="fc2-cl">Copy</span></button>`:''}</div>`
+    ? `<div class="qz-price"><div><div class="qz-pl">${c.pr.size.toUpperCase()} ${c.pr.type}, after code</div><div class="qz-pv">$${fhPx(c.pr.r.disc)}${off?` <s>$${fhPx(c.pr.r.base)}</s>`:''}</div></div>${code&&off?`<button class="fc2-code" title="Copy code" onclick="fcCopy('${sc}',this,event)"><span class="fc2-ci">🎁</span><span class="fc2-cv">${code}</span><span class="fc2-cl">Copy</span></button>`:''}</div>`+(f.affiliateCode?`<div style="font-size:11px;color:var(--gold)">Also enter affiliate code <b>${f.affiliateCode}</b> at checkout</div>`:'')
     : `<div class="qz-price"><div><div class="qz-pl">Price</div><div class="qz-pv qz-np">See firm site</div></div></div>`;
   const logo = `<span class="qz-lg"><span class="qz-mono" style="background:${f.color||'#555'}">${cmpInit(f)}</span><img src="${f.logo}" alt="" style="opacity:0" onload="if(this.naturalWidth>=20)this.style.opacity=1" onerror="this.style.display='none'"></span>`;
   const mc = c.score>=80?'var(--green)':c.score>=65?'var(--gold)':'var(--muted)';
@@ -14460,7 +14560,7 @@ const BLOG_POSTS=[
     <p>Use this 30% to stay in the game and grow. Every payout should fund your next challenge. <a href='https://www.fundedhunt.com' style='color:var(--gold)'>Compare all firm prices and discount codes at FundedHunt.com</a> before you buy.</p>
 
     <div class='blog-highlight'>
-      <strong>Practical move:</strong> Take 30% of your payout and register for a new challenge with a discount code. Use HUNT at FundingPips, NEWYEAR50 at GOAT Funded, or MERRY30 at FXIFY to reduce your challenge cost.
+      <strong>Practical move:</strong> Take 30% of your payout and register for a new challenge with a discount code. Use HUNT at FundingPips, NEWYEAR50 at GOAT Funded, or NEW27 (plus affiliate code HUNT) at FXIFY to reduce your challenge cost.
     </div>
 
     <h2>Bucket 2 - Build Your Personal Trading Capital (25%)</h2>
@@ -16382,7 +16482,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <option>FTMO</option><option>FundedNext</option><option>FundedNext Futures</option><option>FundingPips</option>
         <option>E8 Markets</option><option>FXIFY</option><option>Topstep</option>
         <option>Apex Trader Funding</option><option>The5ers</option><option>Alpha Capital Group</option>
-        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>MyFundedFutures</option>
+        <option>Blueberry Funded</option><option>GOAT Funded Trader</option><option>Blue Guardian</option><option>Shark Funded</option><option>Blue Guardian Futures</option><option>The5ers Futures</option><option>NYS Markets Futures</option><option>Blueberry Futures</option><option>GOAT Funded Futures</option><option>FXIFY Futures (Futureify)</option><option>MyFundedFutures</option>
         <option>Lark Funding</option><option>FundedFirm</option>
         <option>The Funded Room</option><option>Funded Friday</option><option>Top One Trader</option>
         <option>AquaFunded</option><option>Finotive Funding</option><option>Pipstone Capital</option>
