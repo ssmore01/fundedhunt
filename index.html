@@ -17212,17 +17212,27 @@ fix(document.body);new MutationObserver(function(m){m.forEach(function(x){if(x.t
 #hx button.k{border:1px dashed #F5C518;background:transparent;color:#F5C518;border-radius:8px;padding:7px;font-weight:700;cursor:pointer;font-size:12px}
 #hx a.b{background:#F5C518;color:#111;border-radius:8px;padding:10px;font-weight:800;text-decoration:none;font-size:14px}
 #hx small{display:block;margin-top:14px;color:#777;font-size:11px}
-#hxbar{position:fixed;left:0;right:0;bottom:0;z-index:99998;display:none;align-items:center;gap:8px;background:#111114;border-top:2px solid #F5C518;color:#fff;padding:10px 12px;font:600 13px system-ui,sans-serif}
-#hxbar.on{display:flex}
-#hxbar span{flex:1}
-#hxbar button{border:0;border-radius:8px;padding:9px 12px;font-weight:800;cursor:pointer;background:#F5C518;color:#111}
-#hxbar button.z{background:#1E1E24;color:#fff}
 @keyframes hxIn{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
 @keyframes hxGlow{50%{box-shadow:0 0 38px 8px rgba(245,197,24,.55)}}
-@media(max-width:640px){#hx{align-items:flex-end;padding:0}#hx .box{border-radius:18px 18px 0 0;max-height:80vh}#hx .row{grid-template-columns:1fr}#hx .s{min-height:0}#hx h2{font-size:18px;padding:0 30px}#hx p{margin-bottom:10px}#hx .row{gap:8px}#hx .c{gap:5px;padding:9px}#hx .o{font-size:21px}#hx .box{max-height:88vh}#hx button.k{padding:5px}#hx a.b{padding:8px}}
+@media(max-width:640px){
+#hx{align-items:flex-end;padding:0}
+#hx .box{border-radius:18px 18px 0 0;max-height:92vh;max-height:92dvh;padding:14px 12px calc(10px + env(safe-area-inset-bottom))}
+#hx h2{font-size:17px;padding:0 34px}
+#hx p{margin:3px 0 10px;font-size:12px}
+#hx .x{top:6px;right:6px;width:32px;height:32px}
+#hx .row{grid-template-columns:1fr;gap:8px}
+#hx .c{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"n o" "t o" "s s" "k b";gap:3px 8px;padding:10px;text-align:left;align-items:center}
+#hx .n{grid-area:n;justify-content:flex-start;font-size:14px;line-height:1.2}
+#hx .t{grid-area:t}
+#hx .o{grid-area:o;justify-self:end;font-size:22px;margin:8px 0 0;white-space:nowrap;text-align:right}
+#hx .o em{left:auto}
+#hx .s{grid-area:s;min-height:0;font-size:11.5px;line-height:1.4}
+#hx button.k{grid-area:k;margin-top:4px;padding:8px 4px}
+#hx a.b{grid-area:b;margin-top:4px;padding:8px;text-align:center;font-size:13px}
+#hx small{margin-top:8px;font-size:10px}
+}
 @media(prefers-reduced-motion:reduce){#hx .box{animation:none}}
 </style>
-<div id="hxbar"><span>🎄 Holiday offers: up to 75% OFF</span><button class="v">View</button><button class="z" aria-label="Close">&times;</button></div>
 <div id="hx" role="dialog" aria-modal="true" aria-label="Holiday offers">
  <div class="box"><button class="x" aria-label="Close">&times;</button>
   <h2>🎄 Christmas &amp; New Year Offers 🎉</h2>
@@ -17249,18 +17259,13 @@ fix(document.body);new MutationObserver(function(m){m.forEach(function(x){if(x.t
     x.c.map(function(c){return '<button class="k" data-c="'+c+'">Copy code '+c+'</button>'}).join('')+
     '<a class="b" data-i="'+DEALS.indexOf(x)+'" target="_blank" rel="sponsored noopener" href="'+x.u+'">Get deal</a></div>';
   }).join('');
-  var bar=document.getElementById('hxbar'), timer;
   function track(name,data){
     try{if(window.trackEvent) trackEvent(name,data||{})}catch(e){}
     try{if(window.gtag) gtag('event',name,data||{})}catch(e){}
   }
   function done(){try{sessionStorage.setItem('hx','1')}catch(e){}}
-  function hideBar(){bar.classList.remove('on');clearInterval(timer)}
-  function open(){hideBar();box.classList.add('on');done();track('holiday_popup_view')}
+  function open(){box.classList.add('on');done();track('holiday_popup_view')}
   function close(){box.classList.remove('on')}
-  function place(){var c=document.getElementById('cookieBanner');bar.style.bottom=(c&&c.classList.contains('show')?c.offsetHeight:0)+'px'}
-  bar.querySelector('.v').onclick=open;
-  bar.querySelector('.z').onclick=function(){hideBar();done()};
   box.addEventListener('click',function(e){
     if(e.target===box||e.target.className==='x') return close();
     var i=e.target.getAttribute('data-i');
@@ -17271,10 +17276,7 @@ fix(document.body);new MutationObserver(function(m){m.forEach(function(x){if(x.t
     if(c){try{navigator.clipboard.writeText(c)}catch(_){} e.target.textContent='Copied: '+c;}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
-  setTimeout(function(){
-    if(window.matchMedia('(max-width:640px)').matches){place();timer=setInterval(place,500);bar.classList.add('on')}
-    else open();
-  },2500);
+  setTimeout(open,2500);
 })();
 </script>
 </body>
