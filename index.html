@@ -11930,7 +11930,7 @@ Prices are for commission free accounts, checked 30 Dec 2026.`,
     'News holding on funded account also requires Add-On purchase',
     'Consistency Rule on One Phase (40%) and Pro (45%) - best day limits',
     'Classic minimum 4 trading days required to pass each phase',
-    'Newer firm - founded May 2023, just 2 years old',
+    'Newer firm - founded May 2023',
     'One Phase leverage capped at 1:50 Forex (lower than Classic/Pro 1:100)',
     'Instant Program: no weekend holding, bi-weekly rewards only',
     'Max \$200K total funded capital per trader',
@@ -12737,7 +12737,7 @@ function openFirmDetail(id) {
       <div class="about-grid">
         ${[['Max Funding',f.maxFunding],['Profit Split',f.profitSplit],['Payout Frequency',f.payoutFreq],
            ['Drawdown Rules',f.drawdown],['Phases',f.phases],['Country / HQ',ex.headquarters||f.country],
-           ['Established',f.founded+' ('+( 2025-f.founded)+' yrs)'],['Platforms',ex.platforms||'MT4 / MT5']]
+           ['Established',f.founded],['Platforms',ex.platforms||'MT4 / MT5']]
           .map(([k,v])=>`<div class="about-item"><div class="ak">${k}</div><div class="av">${v}</div></div>`).join('')}
       </div>
       <div class="pros-cons">
@@ -12789,7 +12789,7 @@ function openFirmDetail(id) {
         <div class="about-item"><div class="ak">Leverage</div><div class="av">⚡ ${ex.leverage||'Up to 1:100'}</div></div>
         <div class="about-item"><div class="ak">Min Trading Days</div><div class="av">📅 ${ex.minTradingDays||'Varies by plan'}</div></div>
         <div class="about-item"><div class="ak">Scaling</div><div class="av">🚀 ${ex.scaling||f.maxFunding+' max'}</div></div>
-        <div class="about-item"><div class="ak">Years in Operation</div><div class="av">🗓️ ${2025-f.founded} years (since ${f.founded})</div></div>
+        <div class="about-item"><div class="ak">Founded</div><div class="av">🗓️ ${f.founded}</div></div>
         <div class="about-item"><div class="ak">Trustpilot Rating</div><div class="av">⭐ ${f.rating}/5${f.tpWarn?' (star-distribution average - Trustpilot withholds the official rating)':''} - ${f.reviewCount.toLocaleString()} reviews</div></div>
       </div>
     </div>
