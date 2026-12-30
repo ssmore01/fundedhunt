@@ -13756,7 +13756,7 @@ let _currentUser = null;
 let _currentSession = null;
 
 // Invite logged-out visitors to sign in, but only after they have had time to look around
-const AUTH_PROMPT_DELAY = 45000;
+const AUTH_PROMPT_DELAY = 15000;
 function authPromptSeen() { try { return sessionStorage.getItem('fh_authp') === '1'; } catch(e) { return false; } }
 function scheduleAuthPrompt(wait = AUTH_PROMPT_DELAY) {
   if (authPromptSeen()) return;
