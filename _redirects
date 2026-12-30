@@ -10,6 +10,10 @@
 /what-happens-after-you-pass-a-prop-firm-challenge  /what-happens-after-you-pass-prop-firm-challenge  301
 /blog/what-happens-after-you-pass-a-prop-firm-challenge  /what-happens-after-you-pass-prop-firm-challenge  301
 
+# Duplicate article -> the one we keep
+/how-does-prop-firm-challenge-work  /how-prop-firm-challenge-works  301
+/blog/how-does-prop-firm-challenge-work  /how-prop-firm-challenge-works  301
+
 # Tab addresses: serve the app, keep the address in the browser
 /quiz  /  200
 /firms  /  200
