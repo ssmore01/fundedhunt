@@ -13755,6 +13755,19 @@ const supa = supabase.createClient(SUPA_URL, SUPA_KEY, {
 let _currentUser = null;
 let _currentSession = null;
 
+// Invite logged-out visitors to sign in, but only after they have had time to look around
+const AUTH_PROMPT_DELAY = 45000;
+function authPromptSeen() { try { return sessionStorage.getItem('fh_authp') === '1'; } catch(e) { return false; } }
+function scheduleAuthPrompt(wait = AUTH_PROMPT_DELAY) {
+  if (authPromptSeen()) return;
+  setTimeout(() => {
+    if (_currentUser || authPromptSeen()) return;
+    // never stack on top of another popup: try again a little later
+    if (document.querySelector('.overlay.open, #hx.on') || document.hidden) return scheduleAuthPrompt(15000);
+    openAuth('login');
+  }, wait);
+}
+
 // ── Init: Check session on page load ──────────────────────────
 async function supaInit() {
   const { data: { session } } = await supa.auth.getSession();
@@ -13767,7 +13780,7 @@ async function supaInit() {
     lsDel('tj_trades');
     lsDel('fe_journal');
     lsDel('lb_challenges');
-    setTimeout(() => openAuth('login'), 600);
+    scheduleAuthPrompt();
   }
 
   // Listen for auth state changes
@@ -13956,6 +13969,7 @@ async function doLogout() {
 function openAuth(tab='login') {
   // Open combined auth modal
   switchAuth(tab);
+  try { sessionStorage.setItem('fh_authp', '1'); } catch(e) {}
   document.getElementById('overlay-auth').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
