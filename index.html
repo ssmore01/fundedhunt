@@ -55,6 +55,8 @@
 <meta name="twitter:title" content="FundedHunt - Compare 30+ Prop Firms Free | Find Your Perfect Funded Account">
 <meta name="twitter:description" content="Compare 30+ prop firms side by side. Verified payouts, trust scores, AI matching and exclusive discount codes. Find your perfect prop firm - free.">
 
+<script src="/pixel.js"></script>
+
 <!-- ═══════════ GOOGLE ANALYTICS ═══════════ -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSMGF74HYQ"></script>
 <script>
@@ -236,6 +238,7 @@
 /* ── COOKIE BANNER ── */
 #cookieBanner{position:fixed;bottom:0;left:var(--sidebar);right:0;z-index:300;background:rgba(17,17,20,.97);border-top:1px solid var(--border);padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;backdrop-filter:blur(20px);transform:translateY(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);}
 #cookieBanner.show{transform:translateY(0);}
+@media(max-width:768px){#cookieBanner{left:0;padding:12px 16px;flex-direction:column;align-items:stretch;z-index:1200;}#cookieBanner .cookie-btns{justify-content:flex-end;}}
 .cookie-text{font-size:12px;color:var(--muted);line-height:1.6;flex:1;}
 .cookie-text a{color:var(--gold);cursor:pointer;text-decoration:none;}
 .cookie-btns{display:flex;gap:8px;flex-shrink:0;}
@@ -3368,12 +3371,12 @@ setTimeout(pfRender, 500);
         <div class="ld-title">Privacy Policy</div>
         <div class="ld-sub">This Privacy Policy explains how Funded Hunt collects, processes, stores, and protects information when you use our Platform. We are committed to protecting your privacy and complying with applicable data protection laws globally.</div>
         <div class="ld-meta"><span><strong>Last Updated:</strong> March 2025</span><span><strong>Compliant With:</strong> DPDP Act 2023 (India) · GDPR (EU) · IT Rules 2011 · FTC · CCPA (California)</span></div>
-        <div class="lb green"><p><strong>✅ Plain English Summary:</strong> We collect only anonymous analytics via Google Analytics. We never collect your name, email, or financial data. Your Logbook and Journal data stays on your device only - we cannot see it. We never sell any data. Ever.</p></div>
+        <div class="lb green"><p><strong>✅ Plain English Summary:</strong> We use Google Analytics, and the Meta Pixel only if you accept cookies. The Pixel does not receive your name, email, or financial data from us. Your Logbook and Journal data stays on your device only - we cannot see it. We never sell any data. Ever.</p></div>
         <div class="ls"><h2>1. Data Controller</h2><p>Funded Hunt ("we", "us", "our") is the data controller under the Digital Personal Data Protection Act, 2023 (India) and GDPR. For privacy enquiries: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1671647f73607778757356627e7366647966706378727f78713875797b">[email&#160;protected]</a></strong></p></div>
-        <div class="ls"><h2>2. Data We Collect - and What We Do Not</h2><h3>2.1 Anonymous Analytics Only</h3><p>We use Google Analytics (GA4) to collect anonymous, aggregated usage data: pages visited, session duration, device type, browser type, operating system, approximate geographic region (country/city level), and referring website. This data cannot identify you personally.</p><h3>2.2 Device-Only Storage (We Cannot Access)</h3><p>Challenge Logbook, Trade Journal, Growth Tracker, PFPoints, Quiz results, and cookie consent preferences are stored exclusively in your browser's localStorage. This data never leaves your device. We have zero access to it.</p><h3>2.3 What We Explicitly Do NOT Collect</h3><ul><li>Name, email, phone number, or any contact information</li><li>Financial account details or payment data</li><li>Trading account credentials or prop firm login details</li><li>Sensitive personal data (DPDP Act 2023 / GDPR Article 9)</li><li>IP addresses stored against identifiable profiles</li><li>Any cookies other than Google Analytics</li></ul></div>
+        <div class="ls"><h2>2. Data We Collect - and What We Do Not</h2><h3>2.1 Anonymous Analytics Only</h3><p>We use Google Analytics (GA4) to collect anonymous, aggregated usage data: pages visited, session duration, device type, browser type, operating system, approximate geographic region (country/city level), and referring website. This data cannot identify you personally.</p><p><strong>Meta Pixel:</strong> if you accept cookies, Meta receives the pages you visit, your clicks on prop firm offers, and technical data such as your IP address and browser type, to measure our advertising. Meta may link this to your Meta account under its own privacy policy.</p><h3>2.2 Device-Only Storage (We Cannot Access)</h3><p>Challenge Logbook, Trade Journal, Growth Tracker, PFPoints, Quiz results, and cookie consent preferences are stored exclusively in your browser's localStorage. This data never leaves your device. We have zero access to it.</p><h3>2.3 What We Explicitly Do NOT Collect</h3><ul><li>Name, email, phone number, or any contact information</li><li>Financial account details or payment data</li><li>Trading account credentials or prop firm login details</li><li>Sensitive personal data (DPDP Act 2023 / GDPR Article 9)</li><li>IP addresses stored against identifiable profiles</li><li>Any cookies other than Google Analytics and, with your consent, the Meta Pixel</li></ul></div>
         <div class="ls"><h2>3. Legal Basis for Processing</h2><ul><li><strong>Legitimate Interest (GDPR Art. 6(1)(f)):</strong> Anonymous analytics to improve Platform performance.</li><li><strong>Consent (GDPR Art. 6(1)(a) · DPDP Act Section 7):</strong> Google Analytics cookies are only set after you accept the consent banner.</li><li>We process no Special Category data (GDPR Art. 9) or Sensitive Personal Data (DPDP Act Section 2(t)).</li></ul></div>
-        <div class="ls"><h2>4. Cookies</h2><p>We use only Google Analytics cookies (<code>_ga</code>, <code>_ga_*</code>) - analytical, anonymous. We use no advertising, retargeting, social media tracking, or third-party marketing cookies. You can decline all cookies via the consent banner on first visit, or withdraw consent anytime by clearing browser cookies.</p></div>
-        <div class="ls"><h2>5. Data Sharing</h2><p>We do not sell, rent, trade, or share any user data with any third party except: (a) Google Analytics - anonymous aggregated data only; (b) legal authorities if required by law, court order, or government request under IT Act, 2000 (Section 69). When you click affiliate links to prop firm sites, those firms' own privacy policies apply - we have no control over their data practices.</p></div>
+        <div class="ls"><h2>4. Cookies</h2><p>We use Google Analytics cookies (<code>_ga</code>, <code>_ga_*</code>) for analytics. If you accept the consent banner, the Meta Pixel also sets advertising cookies (such as <code>_fbp</code> and <code>_fbc</code>) to measure our ads. You can decline all cookies via the consent banner on first visit, or withdraw consent anytime by clearing browser cookies.</p></div>
+        <div class="ls"><h2>5. Data Sharing</h2><p>We do not sell, rent, trade, or share any user data with any third party except: (a) Google Analytics - anonymous aggregated data only, and Meta Platforms for ad measurement if you accept cookies; (b) legal authorities if required by law, court order, or government request under IT Act, 2000 (Section 69). When you click affiliate links to prop firm sites, those firms' own privacy policies apply - we have no control over their data practices.</p></div>
         <div class="ls"><h2>6. Retention</h2><p>Google Analytics data: maximum 26 months (GA4 default). Device-stored data: retained until you clear it. We retain no server-side personal data.</p></div>
         <div class="ls"><h2>7. Your Rights</h2><p><strong>India (DPDP Act 2023):</strong> Right of access, correction, erasure, grievance redressal, and nominee designation. <strong>EU/UK (GDPR):</strong> Right to access, rectification, erasure, restriction, portability, and objection. <strong>California (CCPA):</strong> Right to know, delete, and opt-out of sale (we do not sell data). Contact <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7215001b1704131c111732061a1702001d0214071c161b1c155c111d1f">[email&#160;protected]</a> to exercise any right. Response within 30 days.</p></div>
         <div class="ls"><h2>8. Children's Privacy</h2><p>This Platform is not directed at individuals under 18. We do not knowingly collect any data from minors.</p></div>
@@ -13478,7 +13481,7 @@ function initLegalPanel() {
 
 function initCookieBanner() {
   const consent = lsGet('cookieConsent');
-  if (!consent) {
+  if (consent !== 'accepted-ads' && consent !== 'declined') {
     setTimeout(() => {
       const b = document.getElementById('cookieBanner');
       if (b) b.classList.add('show');
@@ -13487,7 +13490,8 @@ function initCookieBanner() {
 }
 
 function acceptCookies() {
-  lsSet('cookieConsent', 'accepted');
+  lsSet('cookieConsent', 'accepted-ads');
+  if (window.fhPixelStart) window.fhPixelStart();
   const b = document.getElementById('cookieBanner');
   if (b) { b.style.transition = 'transform .3s'; b.style.transform = 'translateY(100%)'; setTimeout(() => b.remove(), 350); }
   toast('Cookies accepted','🍪','info');
@@ -13759,7 +13763,7 @@ let _currentSession = null;
 const AUTH_PROMPT_DELAY = 15000;
 function authPromptSeen() { try { return sessionStorage.getItem('fh_authp') === '1'; } catch(e) { return false; } }
 function scheduleAuthPrompt(wait = AUTH_PROMPT_DELAY) {
-  if (authPromptSeen()) return;
+  if (authPromptSeen() || window.fhAdVisit) return;
   setTimeout(() => {
     if (_currentUser || authPromptSeen()) return;
     // never stack on top of another popup: try again a little later
@@ -14045,6 +14049,7 @@ async function trackEvent(eventType, data={}) {
 
 // Track firm clicks for affiliate analytics
 async function trackFirmClick(firmId, firmName, discountCode) {
+  if (window.fhClaim) window.fhClaim(firmName);
   try {
     const { error } = await supa.from('affiliate_clicks').insert({
       firm_id:       firmId,
@@ -17190,12 +17195,12 @@ document.addEventListener('DOMContentLoaded', function(){
 </div>
 
 <!-- ══════ COOKIE BANNER ══════ -->
-<div id="cookieBanner" style="position:fixed;bottom:0;left:var(--sidebar);right:0;z-index:300;background:rgba(17,17,20,.97);border-top:1px solid var(--border);padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;backdrop-filter:blur(20px);transform:translateY(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);">
-  <div style="font-size:12px;color:var(--muted);line-height:1.6;flex:1;">
-    🍪 We use Google Analytics (anonymous) to improve FundedHunt. No personal data stored. 
+<div id="cookieBanner">
+  <div class="cookie-text">
+    🍪 We use Google Analytics to improve FundedHunt, and the Meta Pixel to measure our ads if you accept. 
     <a onclick="openLegalPage('privacy')" style="color:var(--gold);cursor:pointer;text-decoration:none;">Privacy Policy</a>
   </div>
-  <div style="display:flex;gap:8px;flex-shrink:0;">
+  <div class="cookie-btns">
     <button onclick="declineCookies()" class="btn btn-outline" style="font-size:12px;padding:6px 14px;">Decline</button>
     <button onclick="acceptCookies()" class="btn btn-gold" style="font-size:12px;padding:6px 14px;">Accept</button>
   </div>
@@ -17290,7 +17295,7 @@ fix(document.body);new MutationObserver(function(m){m.forEach(function(x){if(x.t
     if(c){try{navigator.clipboard.writeText(c)}catch(_){} e.target.textContent='Copied: '+c;}
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
-  setTimeout(open,2500);
+  if(!window.fhAdVisit) setTimeout(open,2500);
 })();
 </script>
 </body>
